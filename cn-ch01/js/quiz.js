@@ -1,0 +1,16 @@
+const QUIZ_DATA = { questions: [
+  { type:"choice", sec:"sec-arch", q:"OSI参考模型中，传输层的数据单位是？", options:["比特","帧","分组","报文段"], answer:3, explain:"传输层数据单位是报文段(TCP)或用户数据报(UDP)。物理层=比特，链路层=帧，网络层=分组/数据报。" },
+  { type:"choice", sec:"sec-arch", q:"在OSI七层模型中，负责路由选择的是哪一层？", options:["物理层","数据链路层","网络层","传输层"], answer:2, explain:"网络层负责路由选择和数据转发，是端到端数据传输的核心层。链路层负责相邻节点间帧传输。" },
+  { type:"choice", sec:"sec-performance", q:"分组长度2000B，链路带宽10Mbps，传输时延为？", options:["0.2ms","1.6ms","2ms","16ms"], answer:1, explain:"传输时延=分组长度/带宽=2000×8bit/10×10⁶bps=16000/10⁷=1.6×10⁻³s=1.6ms。" },
+  { type:"choice", sec:"sec-performance", q:"以下哪种时延与网络带宽无关？", options:["传输时延","传播时延","排队时延","处理时延"], answer:1, explain:"传播时延=链路长度/电磁波速度，只与距离和介质有关，与带宽无关。传输时延=数据长度/带宽，与带宽有关。" },
+  { type:"tf", sec:"sec-arch", q:"TCP/IP模型网络层只支持无连接服务。", answer:0, explain:"正确。TCP/IP网络层(IP)只有无连接的数据报服务，而OSI网络层支持无连接和面向连接两种。" },
+  { type:"choice", sec:"sec-protocol-service", q:"关于协议和服务的区别，正确的是？", options:["协议是垂直的，服务是水平的","协议是水平的，服务是垂直的","协议和服务是同一概念","服务是同层之间的约定"], answer:1, explain:"协议是水平(同层之间)的规则，服务是垂直(层间)的接口。服务是上层能看到的功能，协议对上层透明。" },
+  { type:"choice", sec:"sec-overview", q:"互联网核心部分采用的交换方式是？", options:["电路交换","报文交换","分组交换","信元交换"], answer:2, explain:"互联网核心采用分组交换——数据分为小分组独立路由转发，高效灵活可靠。" },
+  { type:"tf", sec:"sec-arch", q:"在封装过程中，网络层给传输层报文段加上IP首部形成IP数据报。", answer:0, explain:"正确。封装过程：应用层数据→传输层加TCP首部→报文段→网络层加IP首部→IP数据报→链路层加帧首尾→帧。" },
+  { type:"choice", sec:"sec-performance", q:"链路长度2000km，电磁波速度2×10⁸m/s，传播时延为？", options:["1ms","5ms","10ms","20ms"], answer:2, explain:"传播时延=2×10⁶m/(2×10⁸m/s)=10⁻²s=10ms。" },
+  { type:"choice", sec:"sec-protocol-service", q:"协议的三要素是？", options:["语法、语义、同步","格式、编码、传输","数据、地址、控制","发送、接收、确认"], answer:0, explain:"协议三要素：语法(数据格式)、语义(字段含义和操作)、同步(事件顺序和时序)。" },
+  { type:"tf", sec:"sec-overview", q:"电路交换在数据传输前需要建立连接。", answer:0, explain:"正确。电路交换三阶段：建立连接→数据传输→释放连接，传输期间独占线路。" },
+  { type:"choice", sec:"sec-arch", q:"五层协议体系结构从下到上依次是？", options:["物理→链路→网络→传输→应用","应用→传输→网络→链路→物理","物理→网络→链路→传输→应用","链路→物理→网络→应用→传输"], answer:0, explain:"五层模型从下到上：物理层→数据链路层→网络层→传输层→应用层。" },
+  { type:"choice", sec:"sec-performance", q:"网络利用率越高，网络时延会？", options:["越小","不变","越大","先大后小"], answer:2, explain:"利用率越高，排队时延越大，总时延越大。D=D₀/(1-U)，利用率接近100%时延趋于无穷。" },
+  { type:"tf", sec:"sec-arch", q:"OSI模型中，表示层负责数据格式转换和加密。", answer:0, explain:"正确。表示层处理数据格式转换、数据加密解密、数据压缩解压。" },
+] };

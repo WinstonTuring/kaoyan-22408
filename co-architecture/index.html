@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>408考研全科精讲 | 计组 · 操作系统 · 计网 · 数据结构 · 数学一 · 考研政治</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+</head>
+<body>
+  <!-- 顶部导航栏 -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-mark">408</span>
+        <div class="brand-text">
+          <h1>408 考研 · 全科精讲</h1>
+          <span>计组 · 操作系统 · 计网 · 数据结构 · 数学一 · 考研政治 · 共 56 章</span>
+        </div>
+      </div>
+      <nav class="topnav">
+        <button class="course-tab active" data-course="co" id="tab-co">🖥️ 计组</button>
+        <button class="course-tab" data-course="os" id="tab-os">⚙️ 操作系统</button>
+        <button class="course-tab" data-course="net" id="tab-net">🌐 计网</button>
+        <button class="course-tab" data-course="ds" id="tab-ds">📊 数据结构</button>
+        <button class="course-tab" data-course="math" id="tab-math">📐 数学一</button>
+        <button class="course-tab" data-course="pol" id="tab-pol">📋 考研政治</button>
+        <span style="width:12px"></span>
+        <button class="topnav-btn active" data-view="learn">📖 讲解</button>
+        <button class="topnav-btn" data-view="quiz">✍️ 练习</button>
+        <button class="topnav-btn" data-view="summary">🗺️ 图谱</button>
+      </nav>
+      <div class="progress-badge" id="progressBadge" title="你的学习进度">0%</div>
+    </div>
+    <!-- 章节切换条 -->
+    <div class="chapter-bar" id="chapterBar"></div>
+  </header>
+
+  <!-- 主体 -->
+  <main class="layout">
+    <!-- 侧边目录 -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-title" id="sidebarTitle">本章目录</div>
+      <nav class="toc" id="toc"></nav>
+    </aside>
+
+    <!-- 内容区 -->
+    <section class="content" id="content">
+      <!-- 学习视图 -->
+      <div class="view view-learn" id="view-learn"></div>
+
+      <!-- 题目视图 -->
+      <div class="view view-quiz hidden" id="view-quiz">
+        <div class="quiz-header">
+          <h2 id="quizTitle">本章练习</h2>
+          <div class="quiz-stats" id="quizStats">共 0 题</div>
+        </div>
+        <div class="quiz-controls">
+          <button class="btn btn-ghost" id="quizReset">重置本章答题</button>
+          <span class="quiz-hint">选择答案后自动判分并显示解析</span>
+        </div>
+        <div class="quiz-list" id="quizList"></div>
+      </div>
+
+      <!-- 知识图谱视图 -->
+      <div class="view view-summary hidden" id="view-summary">
+        <h2 id="summaryTitle">知识图谱与考点速览</h2>
+        <div id="summaryBody"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 返回顶部 -->
+  <button class="back-to-top" id="backToTop" aria-label="返回顶部">↑</button>
+
+  <!-- 各章数据 -->
+  <script src="js/data/ch01.js"></script>
+  <script src="js/data/ch02.js"></script>
+  <script src="js/data/ch03.js"></script>
+  <script src="js/data/ch04.js"></script>
+  <script src="js/data/ch05.js"></script>
+  <script src="js/data/ch06.js"></script>
+  <script src="js/data/ch07.js"></script>
+  <!-- 操作系统 -->
+  <script src="js/data/os01.js"></script>
+  <script src="js/data/os02.js"></script>
+  <script src="js/data/os03.js"></script>
+  <script src="js/data/os04.js"></script>
+  <script src="js/data/os05.js"></script>
+  <script src="js/data/os06.js"></script>
+  <!-- 计算机网络 -->
+  <script src="js/data/cn01.js"></script>
+  <script src="js/data/cn02.js"></script>
+  <script src="js/data/cn03.js"></script>
+  <script src="js/data/cn04.js"></script>
+  <script src="js/data/cn05.js"></script>
+  <script src="js/data/cn06.js"></script>
+  <!-- 数据结构 -->
+  <script src="js/data/ds01.js"></script>
+  <script src="js/data/ds02.js"></script>
+  <script src="js/data/ds03.js"></script>
+  <script src="js/data/ds04.js"></script>
+  <script src="js/data/ds05.js"></script>
+  <script src="js/data/ds06.js"></script>
+  <script src="js/data/ds07.js"></script>
+  <!-- 数学一 -->
+  <script src="js/data/mh01.js"></script>
+  <script src="js/data/mh02.js"></script>
+  <script src="js/data/mh03.js"></script>
+  <script src="js/data/mh04.js"></script>
+  <script src="js/data/mh05.js"></script>
+  <script src="js/data/mh06.js"></script>
+  <script src="js/data/mh07.js"></script>
+  <script src="js/data/ml01.js"></script>
+  <script src="js/data/ml02.js"></script>
+  <script src="js/data/ml03.js"></script>
+  <script src="js/data/ml04.js"></script>
+  <script src="js/data/mp01.js"></script>
+  <script src="js/data/mp02.js"></script>
+  <script src="js/data/mp03.js"></script>
+  <script src="js/data/mp04.js"></script>
+  <script src="js/data/mp05.js"></script>
+  <script src="js/data/mp06.js"></script>
+  <!-- 考研政治 -->
+  <script src="js/data/pm01.js"></script>
+  <script src="js/data/pm02.js"></script>
+  <script src="js/data/pm03.js"></script>
+  <script src="js/data/pm04.js"></script>
+  <script src="js/data/pm05.js"></script>
+  <script src="js/data/ps01.js"></script>
+  <script src="js/data/ps02.js"></script>
+  <script src="js/data/ps03.js"></script>
+  <script src="js/data/ps04.js"></script>
+  <script src="js/data/ps05.js"></script>
+  <script src="js/data/ph01.js"></script>
+  <script src="js/data/pt01.js"></script>
+  <script src="js/data/pf01.js"></script>
+  <!-- 主逻辑 -->
+  <script src="js/main.js"></script>
+</body>
+</html>

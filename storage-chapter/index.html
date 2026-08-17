@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>计算机组成原理 · 第三章 存储系统 | 408考研精讲</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+</head>
+<body>
+  <!-- 顶部导航栏 -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-mark">记忆</span>
+        <div class="brand-text">
+          <h1>存储系统</h1>
+          <span>计算机组成原理 · 第三章 · 408考研精讲</span>
+        </div>
+      </div>
+      <nav class="topnav">
+        <button class="topnav-btn active" data-view="learn">📖 知识讲解</button>
+        <button class="topnav-btn" data-view="quiz">✍️ 练习题目</button>
+        <button class="topnav-btn" data-view="summary">🗺️ 知识图谱</button>
+      </nav>
+      <div class="progress-badge" id="progressBadge" title="你的学习进度">0%</div>
+    </div>
+  </header>
+
+  <!-- 主体 -->
+  <main class="layout">
+    <!-- 侧边目录 -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-title">本章目录</div>
+      <nav class="toc" id="toc"></nav>
+    </aside>
+
+    <!-- 内容区 -->
+    <section class="content" id="content">
+      <!-- 学习视图 -->
+      <div class="view view-learn" id="view-learn"></div>
+
+      <!-- 题目视图 -->
+      <div class="view view-quiz hidden" id="view-quiz">
+        <div class="quiz-header">
+          <h2>本章练习</h2>
+          <div class="quiz-stats" id="quizStats">共 0 题</div>
+        </div>
+        <div class="quiz-controls">
+          <button class="btn btn-ghost" id="quizReset">重置本次答题</button>
+          <span class="quiz-hint">选择答案后自动判分并显示解析</span>
+        </div>
+        <div class="quiz-list" id="quizList"></div>
+      </div>
+
+      <!-- 知识图谱视图 -->
+      <div class="view view-summary hidden" id="view-summary">
+        <h2>第三章 知识图谱与考点速览</h2>
+        <div id="summaryBody"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 返回顶部 -->
+  <button class="back-to-top" id="backToTop" aria-label="返回顶部">↑</button>
+
+  <script src="js/content.js"></script>
+  <script src="js/quiz.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
