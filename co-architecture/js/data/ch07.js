@@ -1170,4 +1170,13 @@ window.ALL_DATA["ch07"] = Object.assign({
       explain: "100 个时钟周期 = 100 × (1/100MHz) = 100 × 10ns = 1μs。设备每 10μs 产生一个字节，每 10μs 需 CPU 花 1μs 处理 → 占比 = 1/10 = 10%。中断方式每次传送的中断处理开销显著，数据率越高 CPU 负担越重。"
     },
   ],
-}.questions });
+}.questions }, { hotspots: [
+  { title:'中断方式', desc:'中断请求→响应→保护断点→中断服务→恢复→返回的完整过程', lvl:'h' },
+  { title:'DMA方式', desc:'DMA初始化→请求→总线占用→数据传输→结束中断的过程', lvl:'h' },
+  { title:'I/O控制方式对比', desc:'程序查询/程序中断/DMA的速度、CPU利用率、数据传输单位对比', lvl:'h' },
+  { title:'中断优先级与嵌套', desc:'多重中断(开中断)、优先级屏蔽字、不可屏蔽中断', lvl:'m' },
+  { title:'DMA与中断区别', desc:'DMA不破坏CPU现场、成块传输、总线请求vs中断请求', lvl:'m' },
+  { title:'中断隐指令', desc:'关中断→保存PC→引出中断服务程序入口(硬件自动完成)', lvl:'m' },
+  { title:'I/O控制器', desc:'接口功能、数据缓冲、状态控制、地址译码', lvl:'l' },
+  { title:'通道方式', desc:'通道指令、通道程序、比DMA更独立的I/O处理器', lvl:'l' },
+] });

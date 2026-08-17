@@ -825,5 +825,14 @@ const CHAPTER_DATA = {
   ],
 };
 
-CHAPTER_DATA.hotspots = [];
+CHAPTER_DATA.hotspots = [
+  { title:'总线仲裁', desc:'链式查询/计数器定时查询/独立请求方式的原理与优先级', lvl:'h' },
+  { title:'总线带宽计算', desc:'带宽=总线宽度×总线频率，复用时需考虑复用系数', lvl:'h' },
+  { title:'总线定时方式', desc:'同步定时(统一时钟)vs异步定时(握手应答)的优缺点', lvl:'m' },
+  { title:'总线分类', desc:'数据总线/地址总线/控制总线，单向vs双向', lvl:'m' },
+  { title:'总线复用', desc:'地址/数据线复用需额外周期，影响带宽', lvl:'m' },
+  { title:'总线标准', desc:'ISA/PCI/PCI-Express/USB等标准的特点', lvl:'l' },
+  { title:'串行vs并行总线', desc:'串行高频抗干扰、并行同步困难', lvl:'l' },
+  { title:'总线事务', desc:'请求→仲裁→寻址→数据传输→释放的完整过程', lvl:'l' },
+];
 CHAPTER_DATA.mindmap = "";

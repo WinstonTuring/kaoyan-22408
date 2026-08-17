@@ -1670,4 +1670,15 @@ window.ALL_DATA["ch03"] = Object.assign({
       explain: "命中率 = 命中次数 / 总访问次数 = (2000 − 100) / 2000 = 1900/2000 = 95%。强制性/容量/冲突缺失之和 20+50+30=100 正好等于缺失总数，是缺失的分类拆解，不影响命中率计算。"
     },
   ],
-}.questions });
+}.questions }, { hotspots: [
+  { title:'Cache映射方式', desc:'直接映射/全相联/组相联的地址结构与命中率', lvl:'h' },
+  { title:'Cache命中率与效率', desc:'命中率计算、平均访问时间、效率=e/(e+(1-e)×r)', lvl:'h' },
+  { title:'虚拟存储器', desc:'页表/TLB/缺页处理，虚拟地址到物理地址转换', lvl:'h' },
+  { title:'Cache替换算法', desc:'LRU/FIFO/随机，LRU基于局部性原理', lvl:'m' },
+  { title:'Cache写策略', desc:'全写法(写直达)vs写回法、写分配vs非写分配', lvl:'m' },
+  { title:'DRAM vs SRAM', desc:'DRAM电容需刷新(集中/分散)、SRAM触发器不需刷新', lvl:'m' },
+  { title:'存储器扩展', desc:'位扩展(并联)/字扩展(片选)/字位同时扩展', lvl:'m' },
+  { title:'多体交叉存储器', desc:'低位交叉(流水线存取)/高位交叉(并行存取)', lvl:'l' },
+  { title:'ROM类型', desc:'掩模ROM/PROM/EPROM/EEPROM/Flash', lvl:'l' },
+  { title:'存储器与CPU连接', desc:'地址线/数据线/控制线连接、片选逻辑', lvl:'l' },
+] });

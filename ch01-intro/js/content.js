@@ -26,8 +26,8 @@ const CHAPTER_DATA = {
 </table>
 
 <div class="callout tip">
-  <span class="callout-title">为什么划代看“器件”而不是“时间”？</span>
-  <p>因为<strong>器件的换代是根源</strong>：电子管→晶体管→集成电路→大规模集成电路，每一次器件进步都带来速度的指数级提升和体积、功耗、价格的骤降。时间只是结果，器件才是原因。考试若问“划分计算机发展阶段的标志是什么”，答案是<strong>电子元器件</strong>。</p>
+  <span class="callout-title">为什么划代看"器件"而不是"时间"？</span>
+  <p>因为<strong>器件的换代是根源</strong>：电子管→晶体管→集成电路→大规模集成电路，每一次器件进步都带来速度的指数级提升和体积、功耗、价格的骤降。时间只是结果，器件才是原因。考试若问"划分计算机发展阶段的标志是什么"，答案是<strong>电子元器件</strong>。</p>
 </div>
 
 <div class="figure">
@@ -58,12 +58,12 @@ const CHAPTER_DATA = {
 <h3 class="sub">二、摩尔定律</h3>
 <p><strong>摩尔定律</strong>：当价格不变时，集成电路上<strong>可容纳的晶体管数目</strong>约每隔 <strong>18~24 个月</strong>便会增加一倍，性能也将提升一倍。这是 1965 年 Intel 创始人戈登·摩尔提出的<strong>经验观察</strong>，不是物理定律。</p>
 <ul class="fancy">
-  <li><strong>为什么有这么大的影响？</strong>晶体管越多，一块芯片能装下越复杂的电路（更多缓存、更多核心、更宽的数据通路），性能随之指数增长，而成本基本不变。这直接催生了“每两年手机翻倍”的体验。</li>
-  <li><strong>为什么近年放缓？</strong>晶体管尺寸已逼近<strong>原子尺度</strong>（几纳米），再变小会遇到量子效应（电子泄漏）、散热极限、光刻精度三大瓶颈。“摩尔定律的失效”本质是<strong>物理极限</strong>，不是工程师不努力。</li>
+  <li><strong>为什么有这么大的影响？</strong>晶体管越多，一块芯片能装下越复杂的电路（更多缓存、更多核心、更宽的数据通路），性能随之指数增长，而成本基本不变。这直接催生了"每两年手机翻倍"的体验。</li>
+  <li><strong>为什么近年放缓？</strong>晶体管尺寸已逼近<strong>原子尺度</strong>（几纳米），再变小会遇到量子效应（电子泄漏）、散热极限、光刻精度三大瓶颈。"摩尔定律的失效"本质是<strong>物理极限</strong>，不是工程师不努力。</li>
 </ul>
 <div class="callout warn">
   <span class="callout-title">考试陷阱</span>
-  <p>① 摩尔定律是<strong>经验规律/预测</strong>，不是数学定律或物理定律，选“物理定律”的选项必错。<br/>② 内容是“晶体管数目约 18~24 个月翻倍”，不要记成“主频翻倍”或“价格每两年减半”。</p>
+  <p>① 摩尔定律是<strong>经验规律/预测</strong>，不是数学定律或物理定律，选"物理定律"的选项必错。<br/>② 内容是"晶体管数目约 18~24 个月翻倍"，不要记成"主频翻倍"或"价格每两年减半"。</p>
 </div>
 
 <h3 class="sub">三、微处理器的发展</h3>
@@ -113,7 +113,7 @@ const CHAPTER_DATA = {
 <p><strong>计算机系统</strong>由<strong>硬件</strong>和<strong>软件</strong>两大部分组成。</p>
 <ul class="fancy">
   <li><strong>硬件</strong>：计算机的物理实体，看得见摸得着的部件（CPU、内存、硬盘、键盘、显示器）。</li>
-  <li><strong>软件</strong>：程序和数据的总称，是“无形”的指令集合。</li>
+  <li><strong>软件</strong>：程序和数据的总称，是"无形"的指令集合。</li>
 </ul>
 <p>二者关系可以打一个比方：<strong>硬件是人的身体，软件是人的知识和思想</strong>。只有身体没有思想，只是一具空壳；只有思想没有身体，也无从行动。计算机系统必须软硬件结合才能工作。</p>
 <p>更准确地说：<strong>硬件是软件运行的物质基础</strong>（没有 CPU 程序无法执行），<strong>软件是发挥硬件功能的灵魂</strong>（没有软件硬件只是废铁）。二者<strong>相互依存、缺一不可</strong>。</p>
@@ -132,30 +132,30 @@ const CHAPTER_DATA = {
 </div>
 
 <h3 class="sub">二、冯·诺依曼结构：为什么它是革命性的？</h3>
-<p>在冯·诺依曼之前，计算机“编程”是极其痛苦的：人要<strong>手动改变接线</strong>（插拔插线板、设置开关）来告诉机器做什么。改一次程序等于重新“接线”，所以早期计算机是<strong>专用于特定任务</strong>的，换个任务就要大动干戈。</p>
+<p>在冯·诺依曼之前，计算机"编程"是极其痛苦的：人要<strong>手动改变接线</strong>（插拔插线板、设置开关）来告诉机器做什么。改一次程序等于重新"接线"，所以早期计算机是<strong>专用于特定任务</strong>的，换个任务就要大动干戈。</p>
 <p>冯·诺依曼在 1945 年提出一个天才思想——<strong>存储程序（Stored Program）</strong>：</p>
 <div class="callout key">
   <span class="callout-title">存储程序思想（划时代）</span>
   <p><strong>把程序（指令序列）和数据一样，以二进制形式预先存放在存储器中，计算机自动地逐条取出并执行。</strong></p>
-  <p>这个想法为什么革命？打比方：之前改程序就像“每换一次菜谱就要重新装修厨房”；存储程序之后，改程序只需<strong>换一张存好的“菜谱”（换一段程序）</strong>，厨房（硬件）完全不用动。于是计算机从“专用工具”变成了“通用机器”——同一台机器，装财务软件就是财务计算机，装游戏就是游戏机。<strong>通用性是现代计算机的根本特征，全部源于存储程序思想。</strong></p>
+  <p>这个想法为什么革命？打比方：之前改程序就像"每换一次菜谱就要重新装修厨房"；存储程序之后，改程序只需<strong>换一张存好的"菜谱"（换一段程序）</strong>，厨房（硬件）完全不用动。于是计算机从"专用工具"变成了"通用机器"——同一台机器，装财务软件就是财务计算机，装游戏就是游戏机。<strong>通用性是现代计算机的根本特征，全部源于存储程序思想。</strong></p>
 </div>
 
 <p>冯·诺依曼结构的核心特点（考试高频）：</p>
 <ol class="fancy">
-  <li><strong>存储程序</strong>：程序和数据都以二进制形式预先存放在存储器中，计算机自动逐条执行——“存储程序、程序控制”。</li>
-  <li><strong>程序和数据同等对待</strong>：都以二进制代码存放在存储器中，形式上没有区别，都由 CPU 按地址访问。这意味着<strong>程序也可以被当作数据处理</strong>（如编译器就是“处理程序”的程序）。</li>
+  <li><strong>存储程序</strong>：程序和数据都以二进制形式预先存放在存储器中，计算机自动逐条执行——"存储程序、程序控制"。</li>
+  <li><strong>程序和数据同等对待</strong>：都以二进制代码存放在存储器中，形式上没有区别，都由 CPU 按地址访问。这意味着<strong>程序也可以被当作数据处理</strong>（如编译器就是"处理程序"的程序）。</li>
   <li><strong>五大部件</strong>：运算器、控制器、存储器、输入设备、输出设备。</li>
   <li><strong>指令按地址顺序执行</strong>：指令在存储器中按顺序存放，由程序计数器 PC 指明下一条要执行的指令地址。</li>
   <li><strong>以运算器为中心</strong>（早期结构；现代计算机已改为以<strong>存储器</strong>为中心）。</li>
 </ol>
 
 <h3 class="sub">三、五大部件：各司其职</h3>
-<p>用“餐厅”类比：<strong>CPU 是厨师（运算器负责“炒”，控制器负责“看菜谱指挥”），存储器是仓库/冰箱（存食材和菜谱），输入设备是采购员（进货），输出设备是服务员（上菜）</strong>，而连接它们的总线是“走廊”。</p>
+<p>用"餐厅"类比：<strong>CPU 是厨师（运算器负责"炒"，控制器负责"看菜谱指挥"），存储器是仓库/冰箱（存食材和菜谱），输入设备是采购员（进货），输出设备是服务员（上菜）</strong>，而连接它们的总线是"走廊"。</p>
 <table class="cmp">
   <tr><th>部件</th><th>功能</th><th>餐厅类比</th></tr>
-  <tr><td>运算器</td><td>完成算术运算（加减乘除）和逻辑运算（与或非），由 ALU、累加器、寄存器组构成</td><td>厨师的手和锅——真正“干活”</td></tr>
+  <tr><td>运算器</td><td>完成算术运算（加减乘除）和逻辑运算（与或非），由 ALU、累加器、寄存器组构成</td><td>厨师的手和锅——真正"干活"</td></tr>
   <tr><td>控制器</td><td>指挥协调各部件工作：取指令、译码、发出控制信号。由 PC、IR、CU 构成</td><td>厨师的大脑——看菜谱下命令</td></tr>
-  <tr><td>存储器</td><td>存放程序和数据（主存），是计算机的“记忆仓库”</td><td>冰箱和货架——存食材和菜谱</td></tr>
+  <tr><td>存储器</td><td>存放程序和数据（主存），是计算机的"记忆仓库"</td><td>冰箱和货架——存食材和菜谱</td></tr>
   <tr><td>输入设备</td><td>把外部信息（程序、数据）送入计算机</td><td>采购员——进货</td></tr>
   <tr><td>输出设备</td><td>把计算机的处理结果送出去</td><td>服务员——上菜</td></tr>
 </table>
@@ -195,15 +195,15 @@ const CHAPTER_DATA = {
   <div class="figure-caption">图 1.2.2　冯·诺依曼结构五大部件</div>
 </div>
 
-<h3 class="sub">四、“以运算器为中心” vs “以存储器为中心”</h3>
+<h3 class="sub">四、"以运算器为中心" vs "以存储器为中心"</h3>
 <p>这是考试最爱辨析的一点，理解它要回到历史：</p>
 <ul class="fancy">
-  <li><strong>早期（冯·诺依曼原始设计）以运算器为中心</strong>：运算器直接与输入输出设备打交道，数据要“流经”运算器才能进存储器。缺点很明显：<strong>运算器成了所有数据流动的必经之路</strong>，既要算数又要当“中转站”，忙不过来——I/O 设备一多，运算器就被 I/O 挤占，计算性能大打折扣。</li>
-  <li><strong>现代计算机以存储器为中心</strong>：I/O 设备和 CPU 都<strong>直接与存储器打交道</strong>，运算器只需专心算数。打个比方：早期餐厅里所有食材必须先经过“大厨的手”才能进冰箱（大厨被累死）；现代餐厅采购直接入库（进冰箱），大厨只管炒菜。<strong>I/O 设备与主存之间的数据交换不再经过 CPU 运算器，这也是 DMA 技术的思想源头（见第七章）。</strong></li>
+  <li><strong>早期（冯·诺依曼原始设计）以运算器为中心</strong>：运算器直接与输入输出设备打交道，数据要"流经"运算器才能进存储器。缺点很明显：<strong>运算器成了所有数据流动的必经之路</strong>，既要算数又要当"中转站"，忙不过来——I/O 设备一多，运算器就被 I/O 挤占，计算性能大打折扣。</li>
+  <li><strong>现代计算机以存储器为中心</strong>：I/O 设备和 CPU 都<strong>直接与存储器打交道</strong>，运算器只需专心算数。打个比方：早期餐厅里所有食材必须先经过"大厨的手"才能进冰箱（大厨被累死）；现代餐厅采购直接入库（进冰箱），大厨只管炒菜。<strong>I/O 设备与主存之间的数据交换不再经过 CPU 运算器，这也是 DMA 技术的思想源头（见第七章）。</strong></li>
 </ul>
 <div class="callout warn">
   <span class="callout-title">考试陷阱</span>
-  <p>题干若说“冯·诺依曼计算机以存储器为中心”——<strong>错误</strong>。冯·诺依曼<strong>原始</strong>结构是以<strong>运算器</strong>为中心；以存储器为中心是<strong>现代</strong>改进。注意“冯·诺依曼提出时”与“现代计算机”是两个不同的答案。</p>
+  <p>题干若说"冯·诺依曼计算机以存储器为中心"——<strong>错误</strong>。冯·诺依曼<strong>原始</strong>结构是以<strong>运算器</strong>为中心；以存储器为中心是<strong>现代</strong>改进。注意"冯·诺依曼提出时"与"现代计算机"是两个不同的答案。</p>
 </div>
 
 <h3 class="sub">五、冯·诺依曼结构的局限性</h3>
@@ -215,11 +215,11 @@ const CHAPTER_DATA = {
 
 <div class="callout key">
   <span class="callout-title">核心考点：冯·诺依曼特点</span>
-  <p>① <strong>存储程序</strong>（程序和数据都存内存，自动执行）；② <strong>程序与数据同等对待</strong>（都按二进制存放、按地址访问）；③ 五大部件；④ 指令按地址顺序执行；⑤ 以运算器为中心（原始）。常考判断“程序和数据在存储器中无本质区别”——<strong>正确</strong>。</p>
+  <p>① <strong>存储程序</strong>（程序和数据都存内存，自动执行）；② <strong>程序与数据同等对待</strong>（都按二进制存放、按地址访问）；③ 五大部件；④ 指令按地址顺序执行；⑤ 以运算器为中心（原始）。常考判断"程序和数据在存储器中无本质区别"——<strong>正确</strong>。</p>
 </div>
 
 <h3 class="sub">六、软件系统：系统软件 vs 应用软件</h3>
-<p>打个比方：<strong>系统软件是“物业公司”</strong>——管理整栋楼的公共设施（硬件资源），服务所有住户；<strong>应用软件是“住户的装修”</strong>——每户按自己的需求布置。系统软件为应用软件提供运行平台和公共服务。</p>
+<p>打个比方：<strong>系统软件是"物业公司"</strong>——管理整栋楼的公共设施（硬件资源），服务所有住户；<strong>应用软件是"住户的装修"</strong>——每户按自己的需求布置。系统软件为应用软件提供运行平台和公共服务。</p>
 <table class="cmp">
   <tr><th>类型</th><th>含义</th><th>举例</th></tr>
   <tr><td>系统软件</td><td>管理、维护、控制计算机资源的软件，为应用软件提供支撑，与具体应用无关</td><td>操作系统（OS）、编译器、汇编程序、链接程序、数据库管理系统（DBMS）、诊断程序</td></tr>
@@ -228,7 +228,7 @@ const CHAPTER_DATA = {
 
 <div class="callout tip">
   <span class="callout-title">操作系统在软硬件中的位置</span>
-  <p>操作系统是<strong>最核心的系统软件</strong>，它直接管理硬件（处理器、内存、设备、文件），并为上层软件提供“系统调用”接口。可以说 OS 是<strong>软硬件之间的桥梁</strong>——这正是“操作系统”这门课（408 另一门）要讲的内容。</p>
+  <p>操作系统是<strong>最核心的系统软件</strong>，它直接管理硬件（处理器、内存、设备、文件），并为上层软件提供"系统调用"接口。可以说 OS 是<strong>软硬件之间的桥梁</strong>——这正是"操作系统"这门课（408 另一门）要讲的内容。</p>
 </div>
 
 <h3 class="sub">七、翻译程序：编译器、解释器、汇编程序</h3>
@@ -241,11 +241,11 @@ const CHAPTER_DATA = {
 </table>
 <div class="callout warn">
   <span class="callout-title">易错辨析</span>
-  <p>① <strong>编译 vs 解释</strong>：编译是一次翻译成目标代码后执行（“先译后演”），解释是边译边执行（“边译边演”）。C 语言是编译型，Python/早期 BASIC 常为解释型。<br/>② <strong>汇编程序不是“程序”而是“翻译程序”</strong>——它把汇编语言翻译成机器语言，属于系统软件。<br/>③ 编译器和解释器都属于<strong>系统软件</strong>，不要误归为应用软件。</p>
+  <p>① <strong>编译 vs 解释</strong>：编译是一次翻译成目标代码后执行（"先译后演"），解释是边译边执行（"边译边演"）。C 语言是编译型，Python/早期 BASIC 常为解释型。<br/>② <strong>汇编程序不是"程序"而是"翻译程序"</strong>——它把汇编语言翻译成机器语言，属于系统软件。<br/>③ 编译器和解释器都属于<strong>系统软件</strong>，不要误归为应用软件。</p>
 </div>
 
 <h3 class="sub">八、计算机系统的多层次结构</h3>
-<p>从用户到硬件，计算机系统可看作多个层次的虚拟机器，<strong>下层是上层的实现基础</strong>。每一层只“认识”自己的语言，通过翻译/解释与上下层沟通。</p>
+<p>从用户到硬件，计算机系统可看作多个层次的虚拟机器，<strong>下层是上层的实现基础</strong>。每一层只"认识"自己的语言，通过翻译/解释与上下层沟通。</p>
 <div class="figure">
   <svg viewBox="0 0 560 300" width="560" height="300" xmlns="http://www.w3.org/2000/svg">
     <text x="280" y="20" text-anchor="middle" font-size="13" fill="#1d2a6b" font-weight="700">计算机系统多层次结构（自下而上）</text>
@@ -264,23 +264,23 @@ const CHAPTER_DATA = {
     <g stroke="#8b93a7" stroke-width="1.2" fill="none">
       <line x1="20" y1="206" x2="20" y2="222"/><polygon points="20,228 15,218 25,218" fill="#8b93a7"/>
     </g>
-    <text x="280" y="255" text-anchor="middle" font-size="10" fill="#8b93a7">上层语言经翻译/解释为下层语言；除机器语言级外，其余各层都是“虚拟机器”</text>
+    <text x="280" y="255" text-anchor="middle" font-size="10" fill="#8b93a7">上层语言经翻译/解释为下层语言；除机器语言级外，其余各层都是"虚拟机器"</text>
     <text x="280" y="275" text-anchor="middle" font-size="10" fill="#8b93a7">下层到上层：抽象程度递增、越接近用户；实现手段：硬件 / 固件 / 软件</text>
   </svg>
   <div class="figure-caption">图 1.2.3　计算机系统的多层次结构</div>
 </div>
-<p>从下往上，每一层的“翻译关系”：</p>
+<p>从下往上，每一层的"翻译关系"：</p>
 <ul class="fancy">
   <li><strong>微程序级</strong>：机器指令被翻译成更底层的微指令（微操作）来执行，这是硬件的直接实现（详见第五章微程序控制器）。</li>
-  <li><strong>机器语言级</strong>：由硬件直接执行的指令集合——<strong>唯一真正由硬件执行的层</strong>，其余层都是“虚拟机器”。</li>
-  <li><strong>操作系统级</strong>：提供系统调用、进程管理等“软件指令”，由操作系统解释执行，混合了软件和硬件。</li>
+  <li><strong>机器语言级</strong>：由硬件直接执行的指令集合——<strong>唯一真正由硬件执行的层</strong>，其余层都是"虚拟机器"。</li>
+  <li><strong>操作系统级</strong>：提供系统调用、进程管理等"软件指令"，由操作系统解释执行，混合了软件和硬件。</li>
   <li><strong>汇编语言级</strong>：汇编指令由汇编程序翻译成机器指令，面向程序员但对机器细节敏感。</li>
   <li><strong>高级语言级</strong>：高级语言语句由编译器/解释器翻译成下层语言，面向用户，屏蔽机器细节。</li>
 </ul>
 
 <div class="callout warn">
   <span class="callout-title">易错：软件与硬件的逻辑等价</span>
-  <p>软件和硬件在<strong>逻辑功能上等价</strong>——一个功能既可以用硬件实现（速度快）也可以用软件实现（灵活）。但实际系统选择软硬件结合：追求速度用硬件，追求灵活用软件。考研常考“任何操作既可用硬件实现也可用软件实现”——<strong>逻辑上正确</strong>，但物理上受成本/速度权衡制约。</p>
+  <p>软件和硬件在<strong>逻辑功能上等价</strong>——一个功能既可以用硬件实现（速度快）也可以用软件实现（灵活）。但实际系统选择软硬件结合：追求速度用硬件，追求灵活用软件。考研常考"任何操作既可用硬件实现也可用软件实现"——<strong>逻辑上正确</strong>，但物理上受成本/速度权衡制约。</p>
 </div>
 
 <div class="callout key">
@@ -311,16 +311,16 @@ const CHAPTER_DATA = {
 </div>
 
 <h3 class="sub">二、主频与时钟周期</h3>
-<p><strong>时钟周期</strong>是 CPU 最基本的、最小的时间单位（一个“节拍”）。<strong>主频</strong>（时钟频率）是时钟周期的倒数：</p>
+<p><strong>时钟周期</strong>是 CPU 最基本的、最小的时间单位（一个"节拍"）。<strong>主频</strong>（时钟频率）是时钟周期的倒数：</p>
 <p style="text-align:center;font-size:17px;color:var(--c-primary-ink);font-weight:700;margin:8px 0;">主频 = 1 / 时钟周期　⇔　时钟周期 = 1 / 主频</p>
-<p>打个比方：主频就像<strong>人的心跳频率</strong>——心跳越快，单位时间内能完成的动作就越多。2GHz 表示每秒“心跳”20 亿次（20 亿个时钟周期），每个周期 0.5ns。</p>
+<p>打个比方：主频就像<strong>人的心跳频率</strong>——心跳越快，单位时间内能完成的动作就越多。2GHz 表示每秒"心跳"20 亿次（20 亿个时钟周期），每个周期 0.5ns。</p>
 <div class="callout warn">
   <span class="callout-title">易错：主频高 ≠ 性能一定高</span>
-  <p>主频只是“节拍快慢”，真正决定性能的是<strong>指令条数 × 每条指令的周期数 × 时钟周期</strong>三者的乘积。打个比方：心跳快的人（主频高）不一定跑得快——还要看他每一步迈多大（CPI）、要走多远（指令条数）。所以<strong>不同架构的 CPU 不能只比主频</strong>，这就是为什么 3GHz 的 Intel 和 3GHz 的 AMD 性能不同，ARM 手机处理器主频低但能效高。</p>
+  <p>主频只是"节拍快慢"，真正决定性能的是<strong>指令条数 × 每条指令的周期数 × 时钟周期</strong>三者的乘积。打个比方：心跳快的人（主频高）不一定跑得快——还要看他每一步迈多大（CPI）、要走多远（指令条数）。所以<strong>不同架构的 CPU 不能只比主频</strong>，这就是为什么 3GHz 的 Intel 和 3GHz 的 AMD 性能不同，ARM 手机处理器主频低但能效高。</p>
 </div>
 
 <h3 class="sub">三、CPI：每条指令平均时钟周期数</h3>
-<p><strong>CPI（Cycles Per Instruction）</strong>是执行<strong>一条指令所需的平均时钟周期数</strong>。注意是“平均”——因为不同指令耗时不同：</p>
+<p><strong>CPI（Cycles Per Instruction）</strong>是执行<strong>一条指令所需的平均时钟周期数</strong>。注意是"平均"——因为不同指令耗时不同：</p>
 <ul class="fancy">
   <li>简单指令（如寄存器加 ADD）可能只要 <strong>1 个时钟周期</strong>。</li>
   <li>复杂指令（如乘法、访存 LOAD、函数调用 CALL）可能需要 <strong>5~20 个时钟周期</strong>（甚至更多）。</li>
@@ -340,7 +340,7 @@ const CHAPTER_DATA = {
   <p>设：N = 指令条数，CPI = 平均每条指令时钟周期数，f = 主频（Hz），T_c = 时钟周期（s）。</p>
   <p style="text-align:center;font-size:17px;color:var(--c-primary-ink);font-weight:700;margin:8px 0;">CPU 执行时间 = N × CPI × T_c</p>
   <p style="text-align:center;font-size:15px;color:var(--c-primary-ink);font-weight:600;margin:6px 0;">= N × CPI ÷ f　（因为 T_c = 1/f）</p>
-  <p>推导思路：总时钟周期数 = 指令条数 × 平均 CPI（每条指令 N 条、平均每条 CPI 个周期，乘起来就是全部周期数）；每个时钟周期耗时 T_c，故总时间 = 总周期数 × T_c。三变量 N、CPI、f 中任意知道两个关系，就能算第三个——这是本节的“万能钥匙”。</p>
+  <p>推导思路：总时钟周期数 = 指令条数 × 平均 CPI（每条指令 N 条、平均每条 CPI 个周期，乘起来就是全部周期数）；每个时钟周期耗时 T_c，故总时间 = 总周期数 × T_c。三变量 N、CPI、f 中任意知道两个关系，就能算第三个——这是本节的"万能钥匙"。</p>
 </div>
 
 <div class="figure">
@@ -363,7 +363,7 @@ const CHAPTER_DATA = {
     </g>
     <text x="310" y="125" text-anchor="middle" font-size="12" fill="#1d2a6b" font-weight="700">CPU执行时间 = N × CPI × T_c = N × CPI / f</text>
     <text x="310" y="152" text-anchor="middle" font-size="12" fill="#1d2a6b" font-weight="700">MIPS = f / (CPI × 10⁶) = N / (CPU时间 × 10⁶)</text>
-    <text x="310" y="176" text-anchor="middle" font-size="10" fill="#8b93a7">三个量中知道两个的“关系”，即可求第三个；性能优化的核心就是降低 N、CPI 或 T_c</text>
+    <text x="310" y="176" text-anchor="middle" font-size="10" fill="#8b93a7">三个量中知道两个的"关系"，即可求第三个；性能优化的核心就是降低 N、CPI 或 T_c</text>
   </svg>
   <div class="figure-caption">图 1.3.1　性能指标关系</div>
 </div>
@@ -377,19 +377,19 @@ const CHAPTER_DATA = {
 <p><strong>MIPS 公式的推导</strong>（弄懂它就不会忘）：</p>
 <div class="solution">
   <div class="step"><div class="step-num">1</div><div class="step-body">每秒能执行的总指令条数 = 每秒时钟周期数 ÷ 每条指令周期数 = <strong>f / CPI</strong>（条/秒）。</div></div>
-  <div class="step"><div class="step-num">2</div><div class="step-body">MIPS 是“百万条每秒”，所以再除以 10⁶：MIPS = f / (CPI × 10⁶)。</div></div>
+  <div class="step"><div class="step-num">2</div><div class="step-body">MIPS 是"百万条每秒"，所以再除以 10⁶：MIPS = f / (CPI × 10⁶)。</div></div>
   <div class="step"><div class="step-num">3</div><div class="step-body">等价形式：MIPS = N / (执行时间 × 10⁶)。例：主频 1GHz=10⁹，CPI=2，则 MIPS = 10⁹/(2×10⁶) = 500。</div></div>
-  <div class="answer">记住口诀：“每秒条数 = 主频÷CPI，再除百万得 MIPS"。</div>
+  <div class="answer">记住口诀："每秒条数 = 主频÷CPI，再除百万得 MIPS"。</div>
 </div>
 <div class="callout warn">
   <span class="callout-title">易错：MIPS 的三大局限</span>
-  <p>① MIPS 只反映<strong>指令执行速度</strong>，与指令的“含金量”无关——不同机器一条指令做的事不一样，MIPS 高的机器不一定更快（跨机器比较无意义）。<br/>② MIPS 不反映<strong>浮点运算能力</strong>，科学计算要用 FLOPS。<br/>③ MIPS 是“平均每秒条数”，不能反映程序中的最坏情况或实时性。</p>
+  <p>① MIPS 只反映<strong>指令执行速度</strong>，与指令的"含金量"无关——不同机器一条指令做的事不一样，MIPS 高的机器不一定更快（跨机器比较无意义）。<br/>② MIPS 不反映<strong>浮点运算能力</strong>，科学计算要用 FLOPS。<br/>③ MIPS 是"平均每秒条数"，不能反映程序中的最坏情况或实时性。</p>
 </div>
 
 <h3 class="sub">六、基准程序与等效指令速度</h3>
 <ul class="fancy">
   <li><strong>基准程序（Benchmark）</strong>：为比较不同计算机性能而专门设计的标准测试程序集合。它比单个 MIPS 指标更接近真实应用（因为真实程序里指令类型千差万别）。代表作：SPEC 测试集。</li>
-  <li><strong>等效指令速度（吉普森混合法 Gibson）</strong>：按各类指令在<strong>典型程序中的出现频率（混合比例）</strong>加权计算出“平均每条指令执行时间”，再取倒数得到等效 MIPS。本质就是加权平均思想的工程化应用。</li>
+  <li><strong>等效指令速度（吉普森混合法 Gibson）</strong>：按各类指令在<strong>典型程序中的出现频率（混合比例）</strong>加权计算出"平均每条指令执行时间"，再取倒数得到等效 MIPS。本质就是加权平均思想的工程化应用。</li>
 </ul>
 <p>等效执行时间 = Σ (各类指令执行时间 × 占比)，等效 MIPS = 1 / 等效执行时间（单位换算成百万分之一秒）。</p>
 
@@ -399,7 +399,7 @@ const CHAPTER_DATA = {
   <span class="callout-title">Amdahl 定律公式（必背）</span>
   <p>设某部分在原系统中耗时占比为 <strong>F</strong>（可改进比例，0≤F≤1），该部分改进后的加速倍数为 <strong>S</strong>，则整体加速比：</p>
   <p style="text-align:center;font-size:17px;color:var(--c-primary-ink);font-weight:700;margin:8px 0;">加速比 = 1 / [ (1 − F) + F / S ]</p>
-  <p>直觉：<strong>不可改进的部分 (1−F) 永远存在</strong>，它构成了加速的“天花板”。即使 S→∞（可改进部分被改到零时间），整体加速比最多 = 1/(1−F)。所以——优化的第一原则是<strong>优先优化耗时占比大的部分（大 F）</strong>。</p>
+  <p>直觉：<strong>不可改进的部分 (1−F) 永远存在</strong>，它构成了加速的"天花板"。即使 S→∞（可改进部分被改到零时间），整体加速比最多 = 1/(1−F)。所以——优化的第一原则是<strong>优先优化耗时占比大的部分（大 F）</strong>。</p>
 </div>
 <div class="solution">
   <div class="step"><div class="step-num">题</div><div class="step-body">某程序的浮点运算占运行时间的 60%（F=0.6），若把浮点运算速度提高 4 倍（S=4），整体加速比是多少？</div></div>
@@ -409,7 +409,7 @@ const CHAPTER_DATA = {
 </div>
 <div class="callout warn">
   <span class="callout-title">考试陷阱</span>
-  <p>① 常把“可改进比例”说成“占用时间的百分比”，要<strong>先除以总时间得 F</strong>再代入。<br/>② “提高 4 倍”的 S=4 是“变成原来的 4 倍快”（时间变为 1/4），不是“节省 4 倍时间”。<br/>③ 若题目给的是“时间缩短百分比”，需先换算出 S 和 F。</p>
+  <p>① 常把"可改进比例"说成"占用时间的百分比"，要<strong>先除以总时间得 F</strong>再代入。<br/>② "提高 4 倍"的 S=4 是"变成原来的 4 倍快"（时间变为 1/4），不是"节省 4 倍时间"。<br/>③ 若题目给的是"时间缩短百分比"，需先换算出 S 和 F。</p>
 </div>
 
 <h3 class="sub">八、其他指标</h3>
@@ -455,12 +455,12 @@ const CHAPTER_DATA = {
   <div class="step"><div class="step-num">题5</div><div class="step-body">某机原执行时间 100s，其中 80s 花在浮点运算上。若浮点运算部件提速到 5 倍，整体加速比是多少？若想让整体加速比达到 4，浮点部分需提速多少倍？</div></div>
   <div class="step"><div class="step-num">1</div><div class="step-body">第一问：F = 80/100 = 0.8，S = 5。加速比 = 1/[(1−0.8)+0.8/5] = 1/(0.2+0.16) = 1/0.36 ≈ <strong>2.78</strong>。</div></div>
   <div class="step"><div class="step-num">2</div><div class="step-body">第二问：目标加速比 4 = 1/[(1−0.8)+0.8/S]，解得 0.2 + 0.8/S = 0.25，0.8/S = 0.05，S = 16。即浮点部分需提速 <strong>16 倍</strong>。</div></div>
-  <div class="answer">第一问加速比≈2.78；第二问需提速 16 倍。可见 F 固定时，想突破 (1−F) 的天花板代价极大——这也解释了为什么 Amdahl 定律强调“先优化大比例部分”。</div>
+  <div class="answer">第一问加速比≈2.78；第二问需提速 16 倍。可见 F 固定时，想突破 (1−F) 的天花板代价极大——这也解释了为什么 Amdahl 定律强调"先优化大比例部分"。</div>
 </div>
 
 <div class="callout exam">
   <span class="callout-title">考点提示（必记）</span>
-  <p>① 单位换算：1GHz=10⁹Hz，1MHz=10⁶Hz；1s=10³ms=10⁶µs=10⁹ns。<br/>② 核心公式链：T_c=1/f；总周期数=N×CPI；CPU时间=N×CPI×T_c=N×CPI/f；MIPS=f/(CPI×10⁶)。<br/>③ 加权 CPI 用“占比×CPI”求和，占比用小数且和为 1。<br/>④ Amdahl 定律：加速比=1/[(1−F)+F/S]，F 是可改进部分占比。<br/>⑤ 遇到“提速几倍”要理解成“时间变为 1/S"。<br/>⑥ 考试常把主频、CPI、指令条数三变量互换出题，本质都是公式变形——先列出已知量，再选公式，不要跳步。</p>
+  <p>① 单位换算：1GHz=10⁹Hz，1MHz=10⁶Hz；1s=10³ms=10⁶µs=10⁹ns。<br/>② 核心公式链：T_c=1/f；总周期数=N×CPI；CPU时间=N×CPI×T_c=N×CPI/f；MIPS=f/(CPI×10⁶)。<br/>③ 加权 CPI 用"占比×CPI"求和，占比用小数且和为 1。<br/>④ Amdahl 定律：加速比=1/[(1−F)+F/S]，F 是可改进部分占比。<br/>⑤ 遇到"提速几倍"要理解成"时间变为 1/S"。<br/>⑥ 考试常把主频、CPI、指令条数三变量互换出题，本质都是公式变形——先列出已知量，再选公式，不要跳步。</p>
 </div>
       `,
     },
@@ -479,18 +479,18 @@ const CHAPTER_DATA = {
   <li>32 位数据总线：一次并行传 32 位 = 4 字节。</li>
   <li>64 位数据总线：一次并行传 64 位 = 8 字节。</li>
 </ul>
-<p>打个比方：数据总线像“走廊宽度”，带宽越宽，一次能并排搬运的“货物”越多。走廊越宽（数据线越多），每次能同时传的位越多。</p>
+<p>打个比方：数据总线像"走廊宽度"，带宽越宽，一次能并排搬运的"货物"越多。走廊越宽（数据线越多），每次能同时传的位越多。</p>
 <div class="callout warn">
   <span class="callout-title">易错：数据通路带宽 ≠ 机器字长</span>
-  <p><strong>机器字长</strong>是 CPU <strong>内部</strong>一次处理的位数（ALU/寄存器宽度）；<strong>数据通路带宽</strong>是 CPU 与外部（主存）之间数据总线一次传送的位数。<strong>两者可以不同</strong>：例如 32 位 CPU 配 64 位数据总线（一次能取回 8 字节数据供内部两次处理），或 64 位 CPU 配 32 位数据总线（受外部带宽限制）。考试常设“32 位 CPU 的数据总线一定是 32 位吗”——<strong>不一定</strong>。</p>
+  <p><strong>机器字长</strong>是 CPU <strong>内部</strong>一次处理的位数（ALU/寄存器宽度）；<strong>数据通路带宽</strong>是 CPU 与外部（主存）之间数据总线一次传送的位数。<strong>两者可以不同</strong>：例如 32 位 CPU 配 64 位数据总线（一次能取回 8 字节数据供内部两次处理），或 64 位 CPU 配 32 位数据总线（受外部带宽限制）。考试常设"32 位 CPU 的数据总线一定是 32 位吗"——<strong>不一定</strong>。</p>
 </div>
 
 <h3 class="sub">二、数据传输率（总线带宽）</h3>
-<p><strong>数据传输率</strong>（又称<strong>总线带宽</strong>）指<strong>单位时间内总线上传送的数据量</strong>。它是“走廊宽度 × 每秒搬几次”：</p>
+<p><strong>数据传输率</strong>（又称<strong>总线带宽</strong>）指<strong>单位时间内总线上传送的数据量</strong>。它是"走廊宽度 × 每秒搬几次"：</p>
 <p style="text-align:center;font-size:17px;color:var(--c-primary-ink);font-weight:700;margin:8px 0;">总线带宽 = 数据通路宽度 × 总线时钟频率</p>
 <div class="callout key">
   <span class="callout-title">带宽计算三步法（必会）</span>
-  <p>① 先把数据通路宽度换算成<strong>字节</strong>：32 位 → 4B，64 位 → 8B。<br/>② 乘上每秒传送次数（一般就是总线频率，注意题目可能说“每个时钟周期传送一次”或“每两个周期一次”）。<br/>③ 单位统一：频率 66MHz → 66×10⁶ 次/秒，带宽 = 4B × 66×10⁶/s = <strong>264 MB/s</strong>。<br/>若每个时钟周期传送 2 次（DDR 双沿采样），则再 ×2。</p>
+  <p>① 先把数据通路宽度换算成<strong>字节</strong>：32 位 → 4B，64 位 → 8B。<br/>② 乘上每秒传送次数（一般就是总线频率，注意题目可能说"每个时钟周期传送一次"或"每两个周期一次"）。<br/>③ 单位统一：频率 66MHz → 66×10⁶ 次/秒，带宽 = 4B × 66×10⁶/s = <strong>264 MB/s</strong>。<br/>若每个时钟周期传送 2 次（DDR 双沿采样），则再 ×2。</p>
 </div>
 <div class="solution">
   <div class="step"><div class="step-num">题</div><div class="step-body">某总线数据线 64 根，时钟频率 100MHz，每个时钟周期传送一次数据。求总线带宽。</div></div>
@@ -504,11 +504,11 @@ const CHAPTER_DATA = {
   <div class="step"><div class="step-num">1</div><div class="step-body">宽度 = 32 位 = 4 字节。</div></div>
   <div class="step"><div class="step-num">2</div><div class="step-body">每秒传送次数 = 133×10⁶ × 2 = 266×10⁶ 次（DDR 双沿采样翻倍）。</div></div>
   <div class="step"><div class="step-num">3</div><div class="step-body">带宽 = 4B × 266×10⁶ = 1064×10⁶ B/s ≈ <strong>1.06 GB/s</strong>。</div></div>
-  <div class="answer">带宽约 1.06GB/s。注意 DDR（双倍数据率）让频率“等效翻倍”，是常见陷阱。</div>
+  <div class="answer">带宽约 1.06GB/s。注意 DDR（双倍数据率）让频率"等效翻倍"，是常见陷阱。</div>
 </div>
 
 <h3 class="sub">三、可靠性指标</h3>
-<p>可靠性衡量系统“不出故障”的能力，考研偶有概念题：</p>
+<p>可靠性衡量系统"不出故障"的能力，考研偶有概念题：</p>
 <table class="cmp">
   <tr><th>指标</th><th>含义</th><th>公式/单位</th></tr>
   <tr><td>MTBF（平均无故障时间）</td><td>系统两次故障之间的平均正常运行时间，反映<strong>可靠性</strong></td><td>单位：小时（h）</td></tr>
@@ -522,7 +522,7 @@ const CHAPTER_DATA = {
 </div>
 <div class="callout warn">
   <span class="callout-title">易错：MTBF 与 MTTR 的归属</span>
-  <p><strong>MTBF 对应可靠性</strong>（多久坏一次），<strong>MTTR 对应可维护性</strong>（坏了多久修好），<strong>可用性 = MTBF/(MTBF+MTTR)</strong> 综合两者。选择题若说“MTTR 反映可靠性”——<strong>错误</strong>，MTTR 反映的是可维护性。</p>
+  <p><strong>MTBF 对应可靠性</strong>（多久坏一次），<strong>MTTR 对应可维护性</strong>（坏了多久修好），<strong>可用性 = MTBF/(MTBF+MTTR)</strong> 综合两者。选择题若说"MTTR 反映可靠性"——<strong>错误</strong>，MTTR 反映的是可维护性。</p>
 </div>
 
 <h3 class="sub">四、其他指标汇总</h3>
@@ -535,7 +535,7 @@ const CHAPTER_DATA = {
 </table>
 <div class="callout tip">
   <span class="callout-title">本节与后续章节的衔接</span>
-  <p>总线带宽是第六章“总线”的核心计算；MTBF/MTTR 与操作系统“可靠性”相关；数据通路带宽与第五章“数据通路”呼应。本节先把概念建立起来，后续章节会反复用到。</p>
+  <p>总线带宽是第六章"总线"的核心计算；MTBF/MTTR 与操作系统"可靠性"相关；数据通路带宽与第五章"数据通路"呼应。本节先把概念建立起来，后续章节会反复用到。</p>
 </div>
       `,
     },
@@ -548,14 +548,14 @@ const CHAPTER_DATA = {
       kicker: "承上启下",
       lead: "一个 .c 文件如何变成屏幕上跳动的程序？从源程序到执行要经过哪些翻译步骤？CPU 又是如何逐条执行指令的？这一节把“程序的旅程”讲清楚，为第五、六章铺路。",
       body: `
-<h3 class="sub">一、从源程序到可执行文件：程序的“变身之旅”</h3>
-<p>高级语言程序（如 C 语言）必须翻译成机器能识别的机器语言，才能被执行。整个过程像<strong>把一份中文菜谱逐步翻译成厨师能直接照做的“动作清单”</strong>：</p>
+<h3 class="sub">一、从源程序到可执行文件：程序的"变身之旅"</h3>
+<p>高级语言程序（如 C 语言）必须翻译成机器能识别的机器语言，才能被执行。整个过程像<strong>把一份中文菜谱逐步翻译成厨师能直接照做的"动作清单"</strong>：</p>
 <ol class="fancy">
-  <li><strong>预处理</strong>：处理宏、头文件包含、条件编译（#include、#define 等），生成“展开后”的源文件（.i）。输入是 .c，输出是 .i。</li>
+  <li><strong>预处理</strong>：处理宏、头文件包含、条件编译（#include、#define 等），生成"展开后"的源文件（.i）。输入是 .c，输出是 .i。</li>
   <li><strong>编译</strong>：编译器把高级语言整个翻译成<strong>汇编语言程序</strong>（.s）。这是最关键的一步，完成词法/语法/语义分析、优化、生成汇编代码。</li>
   <li><strong>汇编</strong>：汇编器把汇编语言翻译成<strong>机器语言目标文件</strong>（.o，可重定位的机器码）。汇编语言与机器语言基本一一对应，翻译相对机械。</li>
   <li><strong>链接</strong>：链接器把多个目标文件（.o）与库文件链接，解决符号引用（比如你的 main 调用 printf，需要把 printf 的实现连进来），生成<strong>可执行文件</strong>。</li>
-  <li><strong>加载（装入）</strong>：操作系统把可执行文件<strong>装入主存</strong>（此时程序变成“进程”），PC 指向程序入口地址，CPU 开始执行。</li>
+  <li><strong>加载（装入）</strong>：操作系统把可执行文件<strong>装入主存</strong>（此时程序变成"进程"），PC 指向程序入口地址，CPU 开始执行。</li>
 </ol>
 
 <div class="figure">
@@ -587,13 +587,13 @@ const CHAPTER_DATA = {
     <rect x="80" y="120" width="460" height="60" rx="8" fill="#f8f9fc" stroke="#8b93a7"/>
     <text x="310" y="143" text-anchor="middle" font-size="12" fill="#1f2430" font-weight="700">操作系统把可执行文件装入主存（加载/装入）</text>
     <text x="310" y="163" text-anchor="middle" font-size="10" fill="#5a6478">程序 → 进程；PC ← 程序入口地址；CPU 开始逐条取指-译码-执行</text>
-    <text x="310" y="205" text-anchor="middle" font-size="10" fill="#8b93a7">预处理→编译→汇编→链接：这四个步骤可合称“翻译阶段”；加载后才真正进入“执行阶段”</text>
+    <text x="310" y="205" text-anchor="middle" font-size="10" fill="#8b93a7">预处理→编译→汇编→链接：这四个步骤可合称"翻译阶段"；加载后才真正进入"执行阶段"</text>
   </svg>
   <div class="figure-caption">图 1.5.1　从源程序到执行的完整流程</div>
 </div>
 
 <h3 class="sub">二、链接：静态链接 vs 动态链接</h3>
-<p>链接是把多个目标文件“粘”成可执行文件、解决符号引用的过程，有两种方式：</p>
+<p>链接是把多个目标文件"粘"成可执行文件、解决符号引用的过程，有两种方式：</p>
 <table class="cmp">
   <tr><th>方式</th><th>做法</th><th>优点</th><th>缺点</th></tr>
   <tr><td>静态链接</td><td>在<strong>链接时</strong>把库代码<strong>复制进</strong>可执行文件</td><td>运行时不依赖库文件，可独立运行</td><td>文件大、浪费磁盘/内存（每个程序都带一份 printf）</td></tr>
@@ -601,16 +601,16 @@ const CHAPTER_DATA = {
 </table>
 <div class="callout tip">
   <span class="callout-title">日常联想</span>
-  <p>静态链接像“出门自带工具箱”（工具都带着，重但可靠）；动态链接像“用小区公共工具房”（轻便、大家共享，但工具房得开着）。Windows 的 .dll、Linux 的 .so 都是<strong>动态链接库</strong>。</p>
+  <p>静态链接像"出门自带工具箱"（工具都带着，重但可靠）；动态链接像"用小区公共工具房"（轻便、大家共享，但工具房得开着）。Windows 的 .dll、Linux 的 .so 都是<strong>动态链接库</strong>。</p>
 </div>
 
 <h3 class="sub">三、解释 vs 编译（回顾）</h3>
 <div class="callout key">
   <span class="callout-title">编译与解释的本质区别</span>
-  <p><strong>编译（Compile）</strong>：先把整个源程序翻译成目标代码（机器语言），之后执行目标代码。翻译一次、执行多次，执行快。<strong>解释（Interpret）</strong>：不生成目标代码，<strong>边翻译边执行</strong>，每次运行都要重新翻译，执行慢但灵活。早期 BASIC、Shell 脚本多为解释型；C、C++ 是编译型。JAVA 是先编译成字节码（.class），再在运行时由 JVM 解释/即时编译执行——属于“编译+解释”混合。</p>
+  <p><strong>编译（Compile）</strong>：先把整个源程序翻译成目标代码（机器语言），之后执行目标代码。翻译一次、执行多次，执行快。<strong>解释（Interpret）</strong>：不生成目标代码，<strong>边翻译边执行</strong>，每次运行都要重新翻译，执行慢但灵活。早期 BASIC、Shell 脚本多为解释型；C、C++ 是编译型。JAVA 是先编译成字节码（.class），再在运行时由 JVM 解释/即时编译执行——属于"编译+解释"混合。</p>
 </div>
 
-<h3 class="sub">四、指令执行过程：CPU 的“取指-译码-执行”循环</h3>
+<h3 class="sub">四、指令执行过程：CPU 的"取指-译码-执行"循环</h3>
 <p>程序装入主存后，CPU 就开始了一个永不停歇的循环——<strong>取指 → 译码 → 执行</strong>，直到遇到停机指令。这就像厨师按菜谱一道菜一道菜做：<strong>看菜谱（取指）→ 理解做法（译码）→ 动手做（执行）</strong>。</p>
 <ol class="fancy">
   <li><strong>取指（Fetch）</strong>：按<strong>PC（程序计数器）</strong>指示的地址，从主存取出指令，送入 <strong>IR（指令寄存器）</strong>，随后 <strong>PC 自动加 1</strong>（加一个指令字长），指向下一条指令。</li>
@@ -650,26 +650,26 @@ const CHAPTER_DATA = {
 <p>设内存中有一条加法指令 <code class="inline">ADD R1, R2</code>（表示把 R1 和 R2 的内容相加，结果存入 R1），存放在地址 100。让我们从头到尾走一遍：</p>
 <div class="solution">
   <div class="step"><div class="step-num">1</div><div class="step-body"><strong>取指</strong>：PC 当前 = 100。把 100 送 <strong>MAR</strong>（地址寄存器）→ 主存按地址 100 读出指令 <code class="inline">ADD R1,R2</code> → 经 <strong>MDR</strong>（数据寄存器）→ 送入 <strong>IR</strong>。同时 <strong>PC+1 → PC = 101</strong>（已准备好取下一条）。</div></div>
-  <div class="step"><div class="step-num">2</div><div class="step-body"><strong>译码</strong>：控制器读 IR 中的操作码“ADD"，明白这是加法；读地址码字段，知道操作数在寄存器 R1 和 R2 中（<strong>寄存器寻址，无需访存</strong>）。</div></div>
+  <div class="step"><div class="step-num">2</div><div class="step-body"><strong>译码</strong>：控制器读 IR 中的操作码"ADD"，明白这是加法；读地址码字段，知道操作数在寄存器 R1 和 R2 中（<strong>寄存器寻址，无需访存</strong>）。</div></div>
   <div class="step"><div class="step-num">3</div><div class="step-body"><strong>执行</strong>：控制信号把 R1、R2 的内容送入 <strong>ALU</strong>，ALU 执行加法，结果经总线写回 <strong>R1</strong>。本条指令结束。</div></div>
-  <div class="step"><div class="step-num">4</div><div class="step-body">回到取指：按 PC=101 取下一条指令……如此循环，直到取到“停机指令”。若某条指令要访存（如 <code class="inline">LOAD R1, [200]</code>），执行阶段就要先按地址 200 访存取数，再送 ALU/寄存器。</div></div>
-  <div class="answer">全过程：PC→MAR→主存→MDR→IR（取指），译码分析，ALU 运算写回（执行），PC 已指向下一条。这就是第五章“指令周期”的雏形。</div>
+  <div class="step"><div class="step-num">4</div><div class="step-body">回到取指：按 PC=101 取下一条指令……如此循环，直到取到"停机指令"。若某条指令要访存（如 <code class="inline">LOAD R1, [200]</code>），执行阶段就要先按地址 200 访存取数，再送 ALU/寄存器。</div></div>
+  <div class="answer">全过程：PC→MAR→主存→MDR→IR（取指），译码分析，ALU 运算写回（执行），PC 已指向下一条。这就是第五章"指令周期"的雏形。</div>
 </div>
 
 <div class="callout warn">
   <span class="callout-title">易错：PC 到底加多少？</span>
-  <p>取指后 <strong>PC 加 1</strong>，这个“1”表示<strong>一条指令的长度</strong>（一个指令字长），不是字面意义的 1。若按字节编址且指令占 4 字节，则 PC 实际 <strong>+4</strong>；若指令占 2 字节则 +2。第五章会详细展开，这里先建立“PC 指向下一条指令”的直觉。</p>
+  <p>取指后 <strong>PC 加 1</strong>，这个"1"表示<strong>一条指令的长度</strong>（一个指令字长），不是字面意义的 1。若按字节编址且指令占 4 字节，则 PC 实际 <strong>+4</strong>；若指令占 2 字节则 +2。第五章会详细展开，这里先建立"PC 指向下一条指令"的直觉。</p>
 </div>
 
 <h3 class="sub">六、本节与全书的关系：全局坐标</h3>
 <div class="callout key">
-  <span class="callout-title">第一章是全书的“地图”</span>
-  <p>① “存储程序”思想 → 第三章存储系统（程序和数据都存内存）；<br/>② 五大部件 → 第五章 CPU（运算器+控制器）、第六章总线（部件间通信）、第七章 I/O（输入输出设备）；<br/>③ 指令执行过程（取指-译码-执行）→ 第五章指令周期与流水线；<br/>④ 性能指标（CPI、MIPS、带宽、Amdahl）→ 贯穿后续各章的计算题；<br/>⑤ 编译/汇编/链接/加载 → 操作系统课程中的“进程与程序”。<br/><strong>先把本章框架建立好，后续章节学习就有了全局坐标，遇到细节能迅速定位“这在整机中扮演什么角色”。</strong></p>
+  <span class="callout-title">第一章是全书的"地图"</span>
+  <p>① "存储程序"思想 → 第三章存储系统（程序和数据都存内存）；<br/>② 五大部件 → 第五章 CPU（运算器+控制器）、第六章总线（部件间通信）、第七章 I/O（输入输出设备）；<br/>③ 指令执行过程（取指-译码-执行）→ 第五章指令周期与流水线；<br/>④ 性能指标（CPI、MIPS、带宽、Amdahl）→ 贯穿后续各章的计算题；<br/>⑤ 编译/汇编/链接/加载 → 操作系统课程中的"进程与程序"。<br/><strong>先把本章框架建立好，后续章节学习就有了全局坐标，遇到细节能迅速定位"这在整机中扮演什么角色"。</strong></p>
 </div>
 
 <div class="callout exam">
   <span class="callout-title">本章总结</span>
-  <p>第一章虽然内容“概念化”，但它是 408 计组的<strong>总纲</strong>：① 划代与摩尔定律（1.1 记忆题）；② 冯·诺依曼结构与层次结构（1.2 辨析题大户）；③ 性能指标计算（1.3 必考计算，重点！）；④ 硬件指标与带宽（1.4 概念+小计算）；⑤ 程序执行过程（1.5 流程理解）。把 1.3 的计算题练熟、1.2 的辨析弄懂，这一章就能稳定拿分。</p>
+  <p>第一章虽然内容"概念化"，但它是 408 计组的<strong>总纲</strong>：① 划代与摩尔定律（1.1 记忆题）；② 冯·诺依曼结构与层次结构（1.2 辨析题大户）；③ 性能指标计算（1.3 必考计算，重点！）；④ 硬件指标与带宽（1.4 概念+小计算）；⑤ 程序执行过程（1.5 流程理解）。把 1.3 的计算题练熟、1.2 的辨析弄懂，这一章就能稳定拿分。</p>
 </div>
       `,
     },
@@ -677,5 +677,14 @@ const CHAPTER_DATA = {
   ],
 };
 
-CHAPTER_DATA.hotspots = [];
+CHAPTER_DATA.hotspots = [
+  { title:'计算机性能指标计算', desc:'CPI、MIPS、主频、时钟周期的换算与CPU执行时间', lvl:'h' },
+  { title:'冯·诺依曼架构', desc:'存储程序、五大部件、指令执行流程', lvl:'h' },
+  { title:'MIPS与CPU时间', desc:'MIPS=主频/(CPI×10⁶)，CPU时间=指令数×CPI/主频', lvl:'h' },
+  { title:'计算机系统层次结构', desc:'微程序级→机器级→操作系统级→汇编级→高级语言级', lvl:'m' },
+  { title:'存储器层次结构', desc:'寄存器→Cache→主存→辅存，速度递减容量递增', lvl:'m' },
+  { title:'计算机发展历程', desc:'四代计算机(电子管/晶体管/集成电路/大规模集成电路)', lvl:'l' },
+  { title:'摩尔定律', desc:'集成度每18-24个月翻一番', lvl:'l' },
+  { title:'基准程序测试', desc:'用基准程序衡量性能，注意不同基准程序结果不同', lvl:'l' },
+];
 CHAPTER_DATA.mindmap = "";

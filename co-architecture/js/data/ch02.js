@@ -1265,4 +1265,15 @@ window.ALL_DATA["ch02"] = Object.assign({
       explain: "正确。浮点数 N = M × R^E，阶码 E 决定小数点位置（数值范围），尾数 M 决定有效数字位数（精度）。阶码位数越多范围越大，尾数位数越多精度越高。"
     },
   ],
-}.questions });
+}.questions }, { hotspots: [
+  { title:'补码的表示与运算', desc:'补码求法、范围−2ⁿ⁻¹~2ⁿ⁻¹−1、减法转加法', lvl:'h' },
+  { title:'IEEE 754浮点数', desc:'单/双精度格式、偏置127/1023、隐藏位、特殊值', lvl:'h' },
+  { title:'溢出判断', desc:'进位判断、双符号位变形补码、符号位法', lvl:'h' },
+  { title:'海明码与CRC校验', desc:'2ʳ≥k+r+1、S值定位、模2除法', lvl:'h' },
+  { title:'Booth补码乘法', desc:'观察Qi Q(i-1)、01加/10减、算术右移', lvl:'m' },
+  { title:'浮点加减五步', desc:'对阶→尾数加减→规格化→舍入→溢出判断', lvl:'m' },
+  { title:'移位运算规则', desc:'原码右移补0、补码右移补符号、算术vs逻辑移位', lvl:'m' },
+  { title:'先行进位加法器', desc:'Gi=AiBi、Pi=Ai⊕Bi、并行进位链', lvl:'m' },
+  { title:'除法(加减交替法)', desc:'余正商1左移减、余负商0左移加', lvl:'l' },
+  { title:'ALU组成', desc:'算术运算+逻辑运算，由加法器+函数发生器构成', lvl:'l' },
+] });
