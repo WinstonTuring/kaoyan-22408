@@ -55,25 +55,29 @@
       ],
     },
     math: {
-      name: '数学一',
+      name: '考研数学',
       chapters: [
         { key: 'mh01', short: '极限连续', full: '高数·第一章 函数、极限与连续' },
         { key: 'mh02', short: '一元微分', full: '高数·第二章 一元函数微分学' },
         { key: 'mh03', short: '一元积分', full: '高数·第三章 一元函数积分学' },
         { key: 'mh04', short: '多元微分', full: '高数·第四章 多元函数微分学' },
-        { key: 'mh05', short: '多元积分', full: '高数·第五章 多元函数积分学' },
-        { key: 'mh06', short: '级数',   full: '高数·第六章 无穷级数' },
-        { key: 'mh07', short: '微分方程', full: '高数·第七章 常微分方程' },
+        { key: 'mh05', short: '二重积分', full: '高数·第五章 二重积分' },
+        { key: 'mh07', short: '微分方程', full: '高数·第六章 常微分方程' },
         { key: 'ml01', short: '行列式', full: '线代·第一章 行列式' },
         { key: 'ml02', short: '矩阵',   full: '线代·第二章 矩阵' },
         { key: 'ml03', short: '向量方程组', full: '线代·第三章 向量与线性方程组' },
         { key: 'ml04', short: '特征值', full: '线代·第四章 特征值与二次型' },
-        { key: 'mp01', short: '概率',   full: '概率·第一章 随机事件与概率' },
-        { key: 'mp02', short: '随机变量', full: '概率·第二章 随机变量及其分布' },
-        { key: 'mp03', short: '多维',   full: '概率·第三章 多维随机变量' },
-        { key: 'mp04', short: '数字特征', full: '概率·第四章 数字特征' },
-        { key: 'mp05', short: '大数定律', full: '概率·第五章 大数定律与中心极限定理' },
-        { key: 'mp06', short: '数理统计', full: '概率·第六章 数理统计与参数估计' },
+      ],
+    },
+    en: {
+      name: '考研英语',
+      chapters: [
+        { key: 'en01', short: '词汇',     full: '英语·第一章 核心词汇与词根词缀' },
+        { key: 'en02', short: '语法长难句', full: '英语·第二章 语法与长难句分析' },
+        { key: 'en03', short: '阅读理解',  full: '英语·第三章 阅读理解技巧' },
+        { key: 'en04', short: '新题型',    full: '英语·第四章 新题型解题策略' },
+        { key: 'en05', short: '翻译',     full: '英语·第五章 英译汉翻译技巧' },
+        { key: 'en06', short: '写作',     full: '英语·第六章 写作(应用文与图画作文)' },
       ],
     },
     pol: {
@@ -163,7 +167,7 @@
       const done = getSeenSet(c.key).size;
       const full = total > 0 && done === total;
       return `<button class="chapter-btn ${c.key === curChapter ? 'active' : ''}" data-ch="${c.key}">
-        <span class="ch-num">${c.key.replace(/ch|os/, '')}</span>
+        <span class="ch-num">${c.key.replace(/^[a-z]+/, '')}</span>
         <span>${c.short}</span>
         ${full ? '<span class="ch-progress">✓</span>' : ''}
       </button>`;

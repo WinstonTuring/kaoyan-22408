@@ -7,12 +7,12 @@ window.ALL_DATA["ps02"] = Object.assign({
 
   sections: [
     {
-      id: "sec-main",
-      num: "1.1",
-      title: "核心知识点",
+      id: "sec-transition",
+      num: "2.1",
+      title: "新民主主义社会向社会主义过渡",
       kicker: "重点",
-      lead: "新民主主义社会性质、过渡时期总路线、三大改造道路与基本制度确立的意义",
-      body: `<h3 class="sub">一、新民主主义社会的性质</h3>
+      lead: "新民主主义社会的过渡性质与五种经济成分",
+      body: `<h3 class="sub">新民主主义社会的性质</h3>
 <p>从1949年新中国成立到1956年社会主义改造基本完成，我国社会性质是<code class="inline">新民主主义社会</code>。它不是独立的社会形态，而是由新民主主义向社会主义转变的<code class="inline">过渡性社会</code>，属于社会主义体系、由半殖民地半封建社会走向社会主义社会的桥梁。</p>
 <p>新民主主义社会在经济上实行以<strong>国营经济</strong>为主导、五种经济成分并存；政治上实行以工人阶级为领导、工农联盟为基础的人民民主专政；文化上实行马克思主义指导下的新民主主义文化。</p>
 <div class="callout key"><span class="callout-title">核心定性</span>新民主主义社会是<em>过渡性</em>社会形态，属于社会主义体系，但<strong>还不是社会主义社会</strong>。</div>
@@ -26,15 +26,29 @@ window.ALL_DATA["ps02"] = Object.assign({
 <tr><td>私人资本主义经济</td><td>资本主义性质</td><td>限制利用</td></tr>
 <tr><td>国家资本主义经济</td><td>过渡性质</td><td>改造形式</td></tr>
 </tbody>
-</table>
-<h3 class="sub">二、党在过渡时期的总路线</h3>
+</table>`,
+    },
+    {
+      id: "sec-line",
+      num: "2.2",
+      title: "党在过渡时期的总路线",
+      kicker: "重点",
+      lead: "一化三改的“一体两翼”关系与同时并举",
+      body: `<h3 class="sub">党在过渡时期的总路线</h3>
 <p>1953年党提出过渡时期总路线，概括为“<code class="inline">一化三改</code>”，又称“一体两翼”。</p>
 <ul class="fancy">
 <li><strong>一化</strong>：逐步实现国家的社会主义工业化——<em>主体</em></li>
 <li><strong>三改</strong>：逐步实现对农业、手工业、资本主义工商业的社会主义改造——<em>两翼</em></li>
 </ul>
-<div class="callout warn"><span class="callout-title">易错点</span>主体是工业化，两翼是三大改造，二者<strong>同时并举、相互促进</strong>，并非先工业化后改造或先改造后工业化。</div>
-<h3 class="sub">三、社会主义改造道路</h3>
+<div class="callout warn"><span class="callout-title">易错点</span>主体是工业化，两翼是三大改造，二者<strong>同时并举、相互促进</strong>，并非先工业化后改造或先改造后工业化。</div>`,
+    },
+    {
+      id: "sec-reform",
+      num: "2.3",
+      title: "社会主义改造道路",
+      kicker: "重点",
+      lead: "农业、手工业、资本主义工商业三大改造的作用与和平赎买",
+      body: `<h3 class="sub">社会主义改造道路</h3>
 <h4 class="sub">1. 农业的社会主义改造</h4>
 <p>遵循<strong>自愿互利、典型示范、国家帮助</strong>原则，由低级到高级逐步过渡：</p>
 <ol class="fancy">
@@ -58,8 +72,15 @@ window.ALL_DATA["ps02"] = Object.assign({
 <tr><td>全行业公私合营</td><td>高级国家资本主义</td><td>完全社会主义，实行定息</td></tr>
 </tbody>
 </table>
-<div class="callout tip"><span class="callout-title">赎买方式</span>采取<strong>四马分肥</strong>（国家所得税、企业公积金、工人福利费、资方红利）与<strong>定息</strong>两种方式；对资本家“量才使用、适当照顾”。</div>
-<h3 class="sub">四、社会主义基本制度确立的意义</h3>
+<div class="callout tip"><span class="callout-title">赎买方式</span>采取<strong>四马分肥</strong>（国家所得税、企业公积金、工人福利费、资方红利）与<strong>定息</strong>两种方式；对资本家“量才使用、适当照顾”。</div>`,
+    },
+    {
+      id: "sec-significance",
+      num: "2.4",
+      title: "社会主义制度确立的意义",
+      kicker: "重点",
+      lead: "三大改造完成与社会主义基本制度初步确立的历史意义",
+      body: `<h3 class="sub">社会主义基本制度确立的意义</h3>
 <p>到1956年底三大改造基本完成，标志着：</p>
 <ul class="fancy">
 <li>社会主义基本经济制度在我国初步确立</li>
@@ -113,7 +134,7 @@ window.ALL_DATA["ps02"] = Object.assign({
 }, { quiz: { questions: [
   {
     type:"choice",
-    sec:"sec-main",
+    sec:"sec-line",
     q:"“一化三改”中的“一化”指的是什么?",
     options:["农业合作化","社会主义工业化","手工业合作化","资本主义工商业的社会主义改造"],
     answer:1,
@@ -121,7 +142,7 @@ window.ALL_DATA["ps02"] = Object.assign({
   },
   {
     type:"choice",
-    sec:"sec-main",
+    sec:"sec-significance",
     q:"我国对农业、手工业和资本主义工商业的社会主义改造基本完成于哪一年?",
     options:["1952年","1953年","1956年","1958年"],
     answer:2,
@@ -129,7 +150,7 @@ window.ALL_DATA["ps02"] = Object.assign({
   },
   {
     type:"choice",
-    sec:"sec-main",
+    sec:"sec-reform",
     q:"我国对资本主义工商业社会主义改造采取的基本政策是?",
     options:["没收资本","和平赎买","暴力剥夺","自由放任"],
     answer:1,
@@ -137,7 +158,7 @@ window.ALL_DATA["ps02"] = Object.assign({
   },
   {
     type:"choice",
-    sec:"sec-main",
+    sec:"sec-reform",
     q:"下列各项中,属于对资本主义工商业改造的国家资本主义高级形式的是?",
     options:["加工订货","统购包销","公私合营","经销代销"],
     answer:2,
@@ -145,7 +166,7 @@ window.ALL_DATA["ps02"] = Object.assign({
   },
   {
     type:"tf",
-    sec:"sec-main",
+    sec:"sec-line",
     q:"“一化三改”中,“一化”是主体,“三改”是两翼,二者体现了发展生产力与变革生产关系的有机统一。",
     options:["正确","错误"],
     answer:0,
@@ -153,7 +174,7 @@ window.ALL_DATA["ps02"] = Object.assign({
   },
   {
     type:"tf",
-    sec:"sec-main",
+    sec:"sec-significance",
     q:"三大改造的基本完成,标志着我国实现了从新民主主义到社会主义的转变,开始进入社会主义初级阶段。",
     options:["正确","错误"],
     answer:0,

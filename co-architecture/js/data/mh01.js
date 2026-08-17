@@ -1,109 +1,300 @@
 window.ALL_DATA = window.ALL_DATA || {};
 window.ALL_DATA["mh01"] = Object.assign({
-  meta: { title: "第一章 函数、极限与连续", subtitle: "高等数学 · 考研数学一" },
+  meta: { title: "函数、极限与连续", subtitle: "考研数学 · 高等数学 · 考研精讲" },
   sections: [
-    { id:"sec-func", num:"1.1", title:"函数的概念与性质", kicker:"基础", lead:"函数是高等数学的研究对象，理解函数的基本概念和性质是一切的基础。",
-      body: `
+    { id:"sec-function", num:"1.1", title:"函数概念与性质", kicker:"基础", lead:"函数是高等数学的研究对象，掌握函数的定义、性质与运算是一切微积分的起点。", body: `
 <h3 class="sub">一、函数的定义</h3>
-<p>设x和y是两个变量，D是一个非空数集。若对D中每个x，按法则f有唯一确定的y与之对应，则称y是x的<strong>函数</strong>，记 y=f(x)，D为<strong>定义域</strong>。</p>
-<h3 class="sub">二、函数的性质</h3>
+<p>设 <strong>x</strong> 和 <strong>y</strong> 是两个变量，<strong>D</strong> 是一个给定的非空数集。若对 D 中每个数 x，按照某对应法则 <strong>f</strong>，都有唯一确定的数 y 与之对应，则称 <strong>y 是 x 的函数</strong>，记作 y = f(x)，x∈D。其中 D 称为<strong>定义域</strong>，所有函数值构成的集合称为<strong>值域</strong> R<sub>f</sub> = {f(x) | x∈D}。</p>
+<p>两个函数<strong>相同</strong>的充要条件是<strong>定义域</strong>与<strong>对应法则</strong>都相同，与变量所用字母无关。</p>
+
+<h3 class="sub">二、函数的四大性质</h3>
 <table class="cmp">
-  <tr><th>性质</th><th>定义</th><th>判定方法</th></tr>
-  <tr><td>有界性</td><td>|f(x)|≤M对所有x∈D成立</td><td>看值域是否被限定</td></tr>
-  <tr><td>单调性</td><td>x₁<x₂→f(x₁)<f(x₂)（增）</td><td>导数符号法或定义法</td></tr>
-  <tr><td>奇偶性</td><td>f(-x)=f(x)偶，f(-x)=-f(x)奇</td><td>直接代入-x验证</td></tr>
-  <tr><td>周期性</td><td>f(x+T)=f(x)</td><td>找最小正周期T</td></tr>
+<tr><th>性质</th><th>定义（设 f 在 D 上有定义）</th><th>判定要点</th></tr>
+<tr><td><strong>有界性</strong></td><td>∃M>0，∀x∈D，|f(x)|≤M</td><td>有界 ⇔ 既有上界又有下界</td></tr>
+<tr><td><strong>单调性</strong></td><td>x<sub>1</sub><x<sub>2</sub> ⇒ f(x<sub>1</sub>)<f(x<sub>2</sub>)（增）</td><td>可按定义或求导判断</td></tr>
+<tr><td><strong>奇偶性</strong></td><td>f(-x)=f(x) 偶；f(-x)=-f(x) 奇</td><td>定义域须关于原点对称</td></tr>
+<tr><td><strong>周期性</strong></td><td>∃T>0，f(x+T)=f(x)</td><td>最小正周期不一定存在</td></tr>
 </table>
 <div class="callout key">
-  <span class="callout-title">奇偶函数的运算规律（常考）</span>
-  <p>奇+奇=奇，偶+偶=偶，奇×奇=偶，偶×偶=偶，奇×偶=奇。奇函数若在x=0有定义则f(0)=0。偶函数图像关于y轴对称。</p>
+<span class="callout-title">奇偶函数的运算规律</span>
+<p>奇±奇=奇，偶±偶=偶，奇×奇=偶，偶×偶=偶，奇×偶=奇；奇函数若在 x=0 有定义则 f(0)=0；奇函数图像关于原点对称，偶函数图像关于 y 轴对称。</p>
 </div>
-<h3 class="sub">三、基本初等函数</h3>
-<p>五类：<strong>幂函数、指数函数、对数函数、三角函数、反三角函数</strong>。初等函数由基本初等函数经有限次四则运算和复合而成。</p>
-<h3 class="sub">四、复合函数与反函数</h3>
-<p><strong>复合函数</strong> y=f(g(x))：内层函数g的值域必须在外层f的定义域内。<br/><strong>反函数</strong>：单调函数必有反函数。f与f⁻¹关于y=x对称。</p>
-      `},
-    { id:"sec-limit", num:"1.2", title:"极限的概念与计算", kicker:"核心重点", lead:"极限是微积分的基石，掌握各种求极限的方法是考研数学的基本功。",
-      body: `
-<h3 class="sub">一、极限的定义</h3>
-<p><strong>数列极限</strong> lim<sub>n→∞</sub>aₙ=a：对任意ε>0，存在N，当n>N时|aₙ-a|<ε。<br/><strong>函数极限</strong> lim<sub>x→x₀</sub>f(x)=A：对任意ε>0，存在δ>0，当0<|x-x₀|<δ时|f(x)-A|<ε。</p>
-<h3 class="sub">二、极限的性质</h3>
+
+<h3 class="sub">三、复合函数与反函数</h3>
+<p><strong>复合函数</strong>：设 y=f(u)，u=g(x)，当 g 的值域含于 f 的定义域时，y=f(g(x)) 称为复合函数。复合的条件是 <strong>内层函数的值域 ∩ 外层函数的定义域 ≠ ∅</strong>。</p>
+<p><strong>反函数</strong>：若函数 y=f(x) 在 D 上<strong>一一对应</strong>（严格单调即可保证），则存在反函数 x=f⁻¹(y)，习惯记 y=f⁻¹(x)。原函数与反函数图像关于直线 y=x 对称。</p>
+
+<h3 class="sub">四、基本初等函数与初等函数</h3>
 <ul class="fancy">
-  <li><strong>唯一性</strong>：极限若存在则唯一。</li>
-  <li><strong>有界性</strong>：极限存在的函数在去心邻域内有界。</li>
-  <li><strong>保号性</strong>：若lim f(x)=A>0，则在x₀附近f(x)>0（反之不严格成立）。</li>
+<li><strong>幂函数</strong> y = x<sup>α</sup>（α 为常数）</li>
+<li><strong>指数函数</strong> y = a<sup>x</sup>（a>0, a≠1），特别 y = e<sup>x</sup></li>
+<li><strong>对数函数</strong> y = log<sub>a</sub>x（a>0, a≠1），特别 y = ln x</li>
+<li><strong>三角函数</strong> sin x, cos x, tan x, cot x</li>
+<li><strong>反三角函数</strong> arcsin x, arccos x, arctan x, arccot x</li>
 </ul>
-<h3 class="sub">三、求极限的方法（重点汇总）</h3>
-<table class="cmp">
-  <tr><th>方法</th><th>适用场景</th><th>要点</th></tr>
-  <tr><td>直接代入</td><td>连续点</td><td>直接把x₀代入</td></tr>
-  <tr><td>等价无穷小替换</td><td>乘除法中的无穷小</td><td>x→0时sinx~x, tanx~x, eˣ-1~x, ln(1+x)~x, 1-cosx~x²/2</td></tr>
-  <tr><td>洛必达法则</td><td>0/0或∞/∞型</td><td>分子分母分别求导再取极限</td></tr>
-  <tr><td>泰勒公式</td><td>洛必达失效或太复杂</td><td>展开到同阶</td></tr>
-  <tr><td>夹逼准则</td><td>不易直接求</td><td>g(x)≤f(x)≤h(x)且两端极限相等</td></tr>
-  <tr><td>重要极限</td><td>特定形式</td><td>lim(1+1/x)ˣ=e, lim(sinx/x)=1</td></tr>
-</table>
-<div class="callout key">
-  <span class="callout-title">等价无穷小（必背）</span>
-  <p>x→0时：<br/>sinx ~ x，tanx ~ x，arcsinx ~ x，arctanx ~ x<br/>eˣ-1 ~ x，aˣ-1 ~ x·lna<br/>ln(1+x) ~ x，(1+x)ᵃ-1 ~ ax<br/>1-cosx ~ x²/2<br/><strong>只能在乘除中替换，加减中不能直接替换！</strong></p>
-</div>
+<p>以上五类统称<strong>基本初等函数</strong>。由基本初等函数经过<strong>有限次四则运算</strong>和<strong>有限次复合步骤</strong>所构成的、可用一个式子表示的函数，称为<strong>初等函数</strong>。</p>
 <div class="callout warn">
-  <span class="callout-title">洛必达法则使用条件</span>
-  <p>必须是0/0或∞/∞型才能用。每次用前检查类型。如果求导后极限不存在（振荡），不能说明原极限不存在——需换方法。</p>
+<span class="callout-title">易错提醒</span>
+<p>分段函数不一定是非初等函数（绝对值函数 |x| 是初等函数）；定义域要取各部分的交集（复合时）或并集（分段时）；求复合函数定义域须逐层向外推进。</p>
 </div>
-<div class="solution">
-  <div class="step"><div class="step-num">例</div><div class="step-body">求 lim<sub>x→0</sub> (eˣ-1-sinx)/x²</div></div>
-  <div class="step"><div class="step-num">解</div><div class="step-body">0/0型，用洛必达：= lim (eˣ-cosx)/(2x) → 仍0/0，再洛：= lim (eˣ+sinx)/2 = (1+0)/2 = 1/2<br/>或用泰勒：eˣ=1+x+x²/2+o(x²)，sinx=x-x³/6+o(x³)<br/>分子=(1+x+x²/2)-x+o(x²)=1+x²/2-1=x²/2+o(x²)<br/>lim (x²/2)/x² = 1/2</div></div>
-  <div class="answer">极限值为 1/2。</div>
-</div>
-<h3 class="sub">四、两个重要极限</h3>
-<p>① lim<sub>x→0</sub> sinx/x = 1<br/>② lim<sub>x→∞</sub> (1+1/x)ˣ = e （或 lim<sub>x→0</sub>(1+x)^(1/x) = e）</p>
-      `},
-    { id:"sec-continuous", num:"1.3", title:"函数的连续性与间断点", kicker:"重点", lead:"连续性是函数的重要性质，间断点分类是常考点。",
-      body: `
-<h3 class="sub">一、连续的定义</h3>
-<p>f(x)在x₀连续 ⟺ lim<sub>x→x₀</sub>f(x)=f(x₀) ⟺ 左连续且右连续。</p>
-<h3 class="sub">二、间断点分类</h3>
-<table class="cmp">
-  <tr><th>类型</th><th>条件</th><th>例子</th></tr>
-  <tr><td>第一类：可去</td><td>左右极限存在且相等，但不等于f(x₀)或f(x₀)无定义</td><td>sinx/x在x=0</td></tr>
-  <tr><td>第一类：跳跃</td><td>左右极限存在但不相等</td><td>符号函数sgn(x)在x=0</td></tr>
-  <tr><td>第二类：无穷</td><td>至少一侧极限为∞</td><td>1/x在x=0</td></tr>
-  <tr><td>第二类：振荡</td><td>极限不存在且非无穷</td><td>sin(1/x)在x=0</td></tr>
-</table>
+` },
+
+    { id:"sec-limit", num:"1.2", title:"极限概念与性质", kicker:"核心", lead:"极限是微积分的理论基石，理解数列与函数极限的严格定义及其基本性质是后续一切分析的根基。", body: `
+<h3 class="sub">一、数列极限</h3>
+<p>设数列 {a<sub>n</sub>}，若存在常数 A，对 ∀ε>0，∃N∈ℕ，当 n>N 时，恒有 |a<sub>n</sub>−A|<ε，则称数列<strong>收敛</strong>于 A，记 lim<sub>n→∞</sub> a<sub>n</sub> = A。否则称数列<strong>发散</strong>。</p>
+<p><strong>几何意义</strong>：当 n 充分大时，a<sub>n</sub> 全部落入 A 的 ε 邻域 (A−ε, A+ε) 内。</p>
+
+<h3 class="sub">二、函数极限</h3>
+<p><strong>自变量趋于有限值</strong> x→x<sub>0</sub>：对 ∀ε>0，∃δ>0，当 0<|x−x<sub>0</sub>|<δ 时，|f(x)−A|<ε，记 lim<sub>x→x₀</sub> f(x) = A。</p>
+<p><strong>自变量趋于无穷</strong> x→∞：对 ∀ε>0，∃X>0，当 |x|>X 时，|f(x)−A|<ε，记 lim<sub>x→∞</sub> f(x) = A。</p>
 <div class="callout key">
-  <span class="callout-title">间断点判断步骤</span>
-  <p>① 找无定义点或分段点；② 求左右极限；③ 左右极限都存在→第一类（相等为可去，不等为跳跃）；④ 至少一个不存在→第二类。</p>
+<span class="callout-title">极限存在的充要条件</span>
+<p>lim<sub>x→x₀</sub> f(x) = A ⟺ <strong>左极限</strong> lim<sub>x→x₀⁻</sub> f(x) 与<strong>右极限</strong> lim<sub>x→x₀⁺</sub> f(x) 都存在且相等。这是判断分段函数在分界点处极限是否存在的基本方法。</p>
 </div>
-<h3 class="sub">三、闭区间上连续函数的性质</h3>
+
+<h3 class="sub">三、极限的基本性质</h3>
+<table class="cmp">
+<tr><th>性质</th><th>内容</th><th>适用条件</th></tr>
+<tr><td><strong>唯一性</strong></td><td>若极限存在则唯一</td><td>收敛数列或函数极限</td></tr>
+<tr><td><strong>有界性</strong></td><td>收敛数列必有界；若 lim f(x)=A 则 f 在 x₀ 去心邻域有界</td><td>极限存在</td></tr>
+<tr><td><strong>保号性</strong></td><td>若 lim f(x)=A>0，则存在去心邻域使 f(x)>0</td><td>A≠0</td></tr>
+<tr><td><strong>保序性</strong></td><td>若 f(x)≥g(x) 且极限都存在，则 lim f ≥ lim g</td><td>极限存在</td></tr>
+</table>
+<div class="callout warn">
+<span class="callout-title">保号性的逆否命题</span>
+<p>若 lim f(x)=A 且在 x₀ 某去心邻域 f(x)≥0，则 A≥0（注意是 ≥ 不是 >）。常见陷阱：由 f(x)>0 只能推出 A≥0，不能推出 A>0。</p>
+</div>
+
+<h3 class="sub">四、无穷小与无穷大</h3>
+<p><strong>无穷小</strong>：极限为 0 的变量。lim f(x)=A ⟺ f(x)=A+α(x)，其中 α(x) 为无穷小。</p>
+<p><strong>无穷大</strong>：|f(x)| 无限增大的变量。无穷大与无穷小互为<strong>倒数关系</strong>（在极限过程中）：f(x) 为无穷大 ⟺ 1/f(x) 为无穷小。</p>
+<p><strong>无穷小的比较</strong>（设 α、β 为同一极限过程中的无穷小）：</p>
 <ul class="fancy">
-  <li><strong>有界性定理</strong>：闭区间连续函数必有界。</li>
-  <li><strong>最值定理</strong>：闭区间连续函数必有最大值和最小值。</li>
-  <li><strong>零点定理</strong>：f在[a,b]连续，f(a)·f(b)<0，则∃c∈(a,b)使f(c)=0。</li>
-  <li><strong>介值定理</strong>：f在[a,b]连续，f(a)=A, f(b)=B，则对A与B之间任何值C，∃c使f(c)=C。</li>
+<li>若 lim β/α=0，称 β 是比 α <strong>高阶</strong>的无穷小，记 β=o(α)</li>
+<li>若 lim β/α=∞，称 β 是比 α <strong>低阶</strong>的无穷小</li>
+<li>若 lim β/α=c≠0，称 β 与 α <strong>同阶</strong>无穷小；c=1 时称<strong>等价</strong>，记 α~β</li>
 </ul>
-      `},
+` },
+
+    { id:"sec-compute", num:"1.3", title:"极限计算", kicker:"计算", lead:"极限计算是考研必考的核心技能，掌握各类方法与未定式的处理是得分关键。", body: `
+<h3 class="sub">一、极限的四则运算法则</h3>
+<p>若 lim f(x)=A，lim g(x)=B 都存在，则：</p>
+<ul class="fancy">
+<li>lim [f(x)±g(x)] = A±B</li>
+<li>lim [f(x)·g(x)] = A·B</li>
+<li>当 B≠0 时，lim [f(x)/g(x)] = A/B</li>
+</ul>
+<div class="callout warn">
+<span class="callout-title">运算法则使用前提</span>
+<p>必须<strong>各自极限都存在</strong>才能拆开。常见错误：lim (sin x / x) = (lim sin x)/(lim x) = 0/0 —— 分母极限为 0，不能用商的法则。</p>
+</div>
+
+<h3 class="sub">二、两个重要极限</h3>
+<table class="cmp">
+<tr><th>极限</th><th>形式</th><th>推广</th></tr>
+<tr><td><strong>第一个重要极限</strong></td><td>lim<sub>x→0</sub> sin x / x = 1</td><td>lim □→0 sin□ / □ = 1</td></tr>
+<tr><td><strong>第二个重要极限</strong></td><td>lim<sub>x→∞</sub> (1+1/x)<sup>x</sup> = e</td><td>lim (1+□)<sup>1/□</sup> = e（□→0）</td></tr>
+</table>
+
+<h3 class="sub">三、等价无穷小替换</h3>
+<p>当 x→0 时，常用等价无穷小（★必背）：</p>
+<ul class="fancy">
+<li>sin x ~ tan x ~ arcsin x ~ arctan x ~ x</li>
+<li>1 − cos x ~ x²/2</li>
+<li>ln(1+x) ~ x</li>
+<li>e<sup>x</sup>−1 ~ x；a<sup>x</sup>−1 ~ x·ln a</li>
+<li>(1+x)<sup>α</sup>−1 ~ αx</li>
+<li>x − sin x ~ x³/6；x − ln(1+x) ~ x²/2；tan x − x ~ x³/3</li>
+</ul>
+<div class="callout key">
+<span class="callout-title">等价替换原则</span>
+<p>等价无穷小只能对<strong>乘除因子</strong>进行整体替换，<strong>加减项</strong>一般不能单独替换（除非是整体替换）。原因是替换改变的是无穷小的阶，加减中低阶项的精度不能随意丢弃。</p>
+</div>
+
+<h3 class="sub">四、极限存在的两个准则</h3>
+<p><strong>夹逼准则</strong>：若 g(x)≤f(x)≤h(x) 且 lim g(x)=lim h(x)=A，则 lim f(x)=A。适用于<strong>放缩后两端极限相等</strong>的情形，常用于求 n 项和或含 sin、cos 的不等式。</p>
+<p><strong>单调有界准则</strong>：单调有界数列（函数）必有极限。适用于<strong>递推数列</strong>求极限。</p>
+
+<h3 class="sub">五、洛必达法则（预备）</h3>
+<p>用于求 0/0 或 ∞/∞ 型未定式：若 lim f(x)/g(x) 为 0/0 或 ∞/∞ 型，且 lim f'(x)/g'(x) 存在或为 ∞，则 lim f(x)/g(x) = lim f'(x)/g'(x)。详细应用见第 2 章。</p>
+
+<h3 class="sub">六、七种未定式</h3>
+<p>七种基本未定式：<strong>0/0、∞/∞、0·∞、∞−∞、1<sup>∞</sup>、0<sup>0</sup>、∞<sup>0</sup></strong>。其中 0/0 和 ∞/∞ 是基本型，其余须先转化：</p>
+<ul class="fancy">
+<li>0·∞ → 取倒数化为 0/0 或 ∞/∞</li>
+<li>∞−∞ → 通分或有理化化为 0/0</li>
+<li>1<sup>∞</sup>、0<sup>0</sup>、∞<sup>0</sup> → 取对数化为 0·∞，再转化</li>
+</ul>
+
+<div class="solution">
+<div class="step"><div class="step-num">例1</div><div class="step-body">
+<p>求 lim<sub>x→0</sub> (e<sup>x</sup>−1−x) / x²。</p>
+</div></div>
+<div class="step"><div class="step-num">解</div><div class="step-body">
+<p>当 x→0 时，e<sup>x</sup>−1 ~ x，但分子 e<sup>x</sup>−1−x 中若直接用 e<sup>x</sup>−1~x 替换得 (x−x)/x²=0，这是<strong>错误</strong>的，因为加减项不能单独替换。应使用泰勒展开（或洛必达）：</p>
+<p>e<sup>x</sup> = 1 + x + x²/2 + o(x²)，故 e<sup>x</sup>−1−x = x²/2 + o(x²)。</p>
+<p>原式 = lim<sub>x→0</sub> (x²/2 + o(x²)) / x² = 1/2。</p>
+</div></div>
+<div class="answer">极限值为 1/2</div>
+</div>
+
+<div class="solution">
+<div class="step"><div class="step-num">例2</div><div class="step-body">
+<p>求 lim<sub>x→∞</sub> (1 + 3/x)<sup>x</sup>。</p>
+</div></div>
+<div class="step"><div class="step-num">解</div><div class="step-body">
+<p>这是 1<sup>∞</sup> 型，用第二个重要极限。令 t = x/3，则 x = 3t，x→∞ 时 t→∞。</p>
+<p>原式 = lim<sub>t→∞</sub> (1 + 1/t)<sup>3t</sup> = [lim<sub>t→∞</sub> (1+1/t)<sup>t</sup>]<sup>3</sup> = e<sup>3</sup>。</p>
+</div></div>
+<div class="answer">极限值为 e³</div>
+</div>
+
+<div class="solution">
+<div class="step"><div class="step-num">例3</div><div class="step-body">
+<p>求 lim<sub>n→∞</sub> (1/√(n²+1) + 1/√(n²+2) + … + 1/√(n²+n))。</p>
+</div></div>
+<div class="step"><div class="step-num">解</div><div class="step-body">
+<p>用<strong>夹逼准则</strong>。每项满足：1/√(n²+n) ≤ 1/√(n²+k) ≤ 1/√(n²+1)，k=1,…,n。共 n 项：</p>
+<p>n/√(n²+n) ≤ S<sub>n</sub> ≤ n/√(n²+1)</p>
+<p>lim<sub>n→∞</sub> n/√(n²+n) = lim 1/√(1+1/n) = 1，lim<sub>n→∞</sub> n/√(n²+1) = lim 1/√(1+1/n²) = 1。</p>
+<p>由夹逼准则，原极限 = 1。</p>
+</div></div>
+<div class="answer">极限值为 1</div>
+</div>
+` },
+
+    { id:"sec-continuous", num:"1.4", title:"连续性", kicker:"核心", lead:"连续性刻画函数不断裂的特征，间断点分类与连续运算是高频考点。", body: `
+<h3 class="sub">一、连续的定义</h3>
+<p>设函数 f(x) 在 x<sub>0</sub> 的某邻域有定义，若 lim<sub>x→x₀</sub> f(x) = f(x<sub>0</sub>)，则称 f 在 x<sub>0</sub> 处<strong>连续</strong>。</p>
+<p>等价定义：lim<sub>x→x₀</sub> [f(x)−f(x<sub>0</sub>)] = 0，即当 Δx→0 时 Δy→0。用 ε-δ 语言：∀ε>0，∃δ>0，当 |x−x<sub>0</sub>|<δ 时 |f(x)−f(x<sub>0</sub>)|<ε。</p>
+<div class="callout key">
+<span class="callout-title">连续的三条件</span>
+<p>f(x) 在 x<sub>0</sub> 连续 ⟺ ① f(x<sub>0</sub>) 有定义 ② lim<sub>x→x₀</sub> f(x) 存在 ③ 极限值等于函数值。三者缺一则不连续。</p>
+</div>
+<p><strong>左连续</strong>：lim<sub>x→x₀⁻</sub> f(x) = f(x<sub>0</sub>)；<strong>右连续</strong>：lim<sub>x→x₀⁺</sub> f(x) = f(x<sub>0</sub>)。f 在 x<sub>0</sub> 连续 ⟺ 左连续且右连续。</p>
+
+<h3 class="sub">二、间断点及其分类</h3>
+<p>若 f(x) 在 x<sub>0</sub> 不连续，则 x<sub>0</sub> 称为<strong>间断点</strong>。按左右极限是否存在分类：</p>
+<table class="cmp">
+<tr><th>类型</th><th>特征</th><th>子类</th><th>典型例子</th></tr>
+<tr><td rowspan="2"><strong>第一类</strong></td><td rowspan="2">左右极限都存在</td><td>可去：左=右≠f(x₀)</td><td>sin x / x 在 x=0</td></tr>
+<tr><td>跳跃：左≠右</td><td>sgn(x) 在 x=0</td></tr>
+<tr><td rowspan="2"><strong>第二类</strong></td><td rowspan="2">左右极限至少一个不存在</td><td>无穷型</td><td>1/x 在 x=0</td></tr>
+<tr><td>振荡型</td><td>sin(1/x) 在 x=0</td></tr>
+</table>
+<div class="callout warn">
+<span class="callout-title">分类判别步骤</span>
+<p>先求左右极限 lim<sub>x→x₀⁻</sub> f(x) 和 lim<sub>x→x₀⁺</sub> f(x)：① 若都存在且相等但不等于 f(x₀)（或 f(x₀) 无定义）→ 可去间断点；② 都存在但不等 → 跳跃间断点；③ 至少一个不存在（无穷或振荡）→ 第二类间断点。</p>
+</div>
+
+<h3 class="sub">三、连续函数的运算</h3>
+<p><strong>四则运算</strong>：若 f、g 在 x<sub>0</sub> 连续，则 f±g、f·g 在 x<sub>0</sub> 连续；当 g(x<sub>0</sub>)≠0 时 f/g 也连续。</p>
+<p><strong>复合函数</strong>：若 g 在 x<sub>0</sub> 连续，f 在 g(x<sub>0</sub>) 连续，则 f(g(x)) 在 x<sub>0</sub> 连续。</p>
+<p><strong>反函数</strong>：严格单调连续函数的反函数仍连续。</p>
+<div class="callout key">
+<span class="callout-title">初等函数的连续性</span>
+<p>基本初等函数在其定义域内连续；<strong>初等函数在其定义区间内连续</strong>。这是求初等函数极限的重要依据：若 x<sub>0</sub> 在定义区间内，则 lim<sub>x→x₀</sub> f(x) = f(x<sub>0</sub>)，即直接代入。</p>
+</div>
+
+<div class="solution">
+<div class="step"><div class="step-num">例</div><div class="step-body">
+<p>讨论 f(x) = (x²−1)/(x−1) 在 x=1 处的间断点类型。</p>
+</div></div>
+<div class="step"><div class="step-num">解</div><div class="step-body">
+<p>f(1) 无定义，故 x=1 是间断点。</p>
+<p>lim<sub>x→1</sub> (x²−1)/(x−1) = lim<sub>x→1</sub> (x+1) = 2，左右极限都存在且相等。</p>
+<p>左右极限存在 → 第一类；左=右=2≠f(1)（无定义）→ <strong>可去间断点</strong>。补充定义 f(1)=2 即可使其连续。</p>
+</div></div>
+<div class="answer">x=1 为可去间断点（第一类）</div>
+</div>
+` },
+
+    { id:"sec-closed", num:"1.5", title:"闭区间上连续函数的性质", kicker:"理论", lead:"闭区间上连续函数具有最值、有界、零点、介值四大性质，是证明题的理论工具。", body: `
+<h3 class="sub">一、最值定理</h3>
+<p>若 f(x) 在<strong>闭区间 [a, b]</strong> 上连续，则 f 在 [a, b] 上必能取得<strong>最大值</strong>和<strong>最小值</strong>。</p>
+<p>即存在 ξ<sub>1</sub>, ξ<sub>2</sub>∈[a, b]，使 f(ξ<sub>1</sub>) = max，f(ξ<sub>2</sub>) = min，且对一切 x∈[a,b] 有 m ≤ f(x) ≤ M。</p>
+
+<h3 class="sub">二、有界性定理</h3>
+<p>若 f(x) 在闭区间 [a, b] 上连续，则 f 在 [a, b] 上<strong>有界</strong>。这是最值定理的直接推论。</p>
+
+<h3 class="sub">三、零点定理（根的存在性定理）</h3>
+<div class="callout key">
+<span class="callout-title">零点定理</span>
+<p>若 f(x) 在 [a, b] 上连续，且 f(a)·f(b) < 0（端点值异号），则在 (a, b) 内<strong>至少存在一点 ξ</strong>，使 f(ξ) = 0。</p>
+</div>
+<div class="figure">
+<svg viewBox="0 0 320 180" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:360px;">
+  <line x1="30" y1="150" x2="300" y2="150" stroke="#888" stroke-width="1.5"/>
+  <line x1="30" y1="20" x2="30" y2="160" stroke="#888" stroke-width="1.5"/>
+  <path d="M 50 50 Q 120 170 180 150 T 290 80" fill="none" stroke="#3b82f6" stroke-width="2.5"/>
+  <circle cx="55" cy="55" r="4" fill="#ef4444"/>
+  <circle cx="285" cy="85" r="4" fill="#ef4444"/>
+  <circle cx="160" cy="150" r="5" fill="#22c55e"/>
+  <text x="42" y="45" font-size="13" fill="#ef4444">f(a)</text>
+  <text x="275" y="78" font-size="13" fill="#ef4444">f(b)</text>
+  <text x="150" y="172" font-size="13" fill="#22c55e">ξ</text>
+  <text x="48" y="170" font-size="12" fill="#888">a</text>
+  <text x="280" y="170" font-size="12" fill="#888">b</text>
+</svg>
+<div class="figure-caption">零点定理图示：连续曲线从负到正必穿过 x 轴</div>
+</div>
+
+<h3 class="sub">四、介值定理</h3>
+<div class="callout key">
+<span class="callout-title">介值定理</span>
+<p>设 f(x) 在 [a, b] 上连续，m、M 分别为最小值和最大值，则对任意满足 m ≤ μ ≤ M 的实数 μ，至少存在一点 ξ∈[a, b]，使 f(ξ) = μ。</p>
+</div>
+<p><strong>推论</strong>：若 f 在 [a,b] 连续，f(a)≠f(b)，则对 f(a) 与 f(b) 之间的任一值 C，至少存在 ξ∈(a,b) 使 f(ξ)=C。零点定理是其 μ=0 的特例。</p>
+
+<div class="callout warn">
+<span class="callout-title">四大定理的共同前提</span>
+<p>最值、有界、零点、介值定理都要求<strong>闭区间</strong>和<strong>连续</strong>两个条件同时成立。开区间或不连续函数不一定满足——例如 f(x)=1/x 在 (0,1] 连续但无界，f(x)=x 在 (0,1) 连续但取不到最值。</p>
+</div>
+
+<div class="solution">
+<div class="step"><div class="step-num">例</div><div class="step-body">
+<p>证明方程 x³ − 4x² + 1 = 0 在 (0, 1) 内至少有一个实根。</p>
+</div></div>
+<div class="step"><div class="step-num">证</div><div class="step-body">
+<p>令 f(x) = x³ − 4x² + 1，f(x) 是多项式，在闭区间 [0, 1] 上连续。</p>
+<p>f(0) = 0 − 0 + 1 = 1 > 0，f(1) = 1 − 4 + 1 = −2 < 0。</p>
+<p>f(0)·f(1) = 1×(−2) = −2 < 0，端点值异号。</p>
+<p>由<strong>零点定理</strong>，∃ξ∈(0, 1) 使 f(ξ) = 0，即方程在 (0,1) 内至少有一个实根。</p>
+</div></div>
+<div class="answer">证毕：方程在 (0,1) 内至少有一实根</div>
+</div>
+
+<div class="callout exam">
+<span class="callout-title">章末总结</span>
+<p>本章核心：① 函数性质判别 ② 极限计算（等价替换+洛必达+泰勒+夹逼+单调有界）③ 间断点分类 ④ 闭区间连续函数四大定理的应用证明。计算题注意未定式类型转化，证明题善用零点定理构造辅助函数。</p>
+</div>
+` },
   ],
   hotspots: [
-    { title:"等价无穷小替换", desc:"x→0时sinx~x等7个公式，只用于乘除", lvl:"h" },
-    { title:"洛必达法则", desc:"0/0和∞/∞型，每次检查类型", lvl:"h" },
-    { title:"间断点分类", desc:"第一类(可去/跳跃)vs第二类(无穷/振荡)", lvl:"h" },
-    { title:"两个重要极限", desc:"sinx/x=1和(1+1/x)^x=e", lvl:"h" },
-    { title:"闭区间连续函数性质", desc:"有界/最值/零点/介值定理", lvl:"m" },
-    { title:"泰勒展开求极限", desc:"展开到同阶，消除不定式", lvl:"m" },
-    { title:"奇偶函数运算", desc:"奇+奇=奇,奇×奇=偶", lvl:"m" },
-    { title:"夹逼准则", desc:"g≤f≤h且两端极限相等", lvl:"l" },
+    { title:"等价无穷小替换", desc:"只能替换乘除因子，加减项慎用", lvl:"h" },
+    { title:"两个重要极限", desc:"sinx/x=1 与 (1+1/x)^x=e 的推广形式", lvl:"h" },
+    { title:"间断点分类", desc:"可去/跳跃/第二类的判别，分段函数分界点", lvl:"h" },
+    { title:"零点定理应用", desc:"证明方程根的存在性，构造辅助函数", lvl:"h" },
+    { title:"夹逼准则", desc:"n 项和、含三角函数的放缩求极限", lvl:"m" },
+    { title:"单调有界准则", desc:"递推数列求极限，先证有界再证单调", lvl:"m" },
+    { title:"1^∞型极限", desc:"取对数或用第二个重要极限", lvl:"m" },
+    { title:"保号性", desc:"极限符号与函数符号的关系及逆否命题", lvl:"m" },
+    { title:"函数奇偶性与周期性", desc:"定义域对称条件及运算规律", lvl:"l" },
   ],
   mindmap: "",
 }, { quiz: { questions: [
-  { type:"tf", sec:"sec-func", q:"若f(x)为奇函数且在x=0处有定义，则f(0)=0。", answer:0, explain:"正确。由奇函数定义f(-x)=-f(x)，令x=0得f(0)=-f(0)，即2f(0)=0，故f(0)=0。这是奇函数的重要性质，常用于判定或简化计算。注意前提是f(x)在x=0有定义；若x=0不在定义域内则无从谈及f(0)。" },
-  { type:"choice", sec:"sec-limit", q:"求极限 lim(x→0) (eˣ-1-sinx)/x² 的值。", options:["0","1/2","1","2"], answer:1, explain:"这是0/0型未定式。方法一（泰勒展开）：eˣ=1+x+x²/2+o(x²)，sinx=x-x³/6+o(x³)，分子=(1+x+x²/2)-1-x+o(x²)=x²/2+o(x²)，故极限=lim (x²/2)/x²=1/2。方法二（洛必达）：lim (eˣ-1-sinx)/x²，0/0型，分子分母求导得lim (eˣ-cosx)/(2x)，仍0/0型，再洛得lim (eˣ+sinx)/2=(1+0)/2=1/2。两种方法结果一致。" },
-  { type:"choice", sec:"sec-continuous", q:"函数 f(x)=sinx/x 在 x=0 处的间断点类型是？", options:["跳跃间断点","可去间断点","无穷间断点","振荡间断点"], answer:1, explain:"f(x)在x=0无定义，但lim(x→0) sinx/x=1（第一个重要极限），左右极限都存在且相等。左右极限存在且相等但不等于函数值（或函数值无定义）的间断点属于第一类中的可去间断点。若补充定义f(0)=1，则函数在x=0处连续。区分关键：第一类要求左右极限都存在，可去=左右极限相等，跳跃=左右极限不等。" },
-  { type:"choice", sec:"sec-limit", q:"求极限 lim(x→∞) (1+2/x)ˣ 的值。", options:["e","e²","1","∞"], answer:1, explain:"凑第二个重要极限lim(x→∞)(1+1/x)ˣ=e。原式=lim(x→∞) [(1+2/x)^(x/2)]²，令t=x/2，则当x→∞时t→∞，括号内为(1+1/t)^t→e，故整体→e²。一般结论：lim(x→∞)(1+a/x)ˣ=eᵃ。关键技巧是把指数与括号内分母配成倒数关系，再整体取方。" },
-  { type:"tf", sec:"sec-continuous", q:"设f(x)在闭区间[a,b]上连续，且f(a)·f(b)<0，则在开区间(a,b)内f(x)至少有一个零点。", answer:0, explain:"正确。这是闭区间上连续函数的零点定理（介值定理的推论）。条件有三：f在闭区间[a,b]连续、f(a)与f(b)异号，结论是至少存在一点c∈(a,b)使f(c)=0。注意三点：①只保证至少一个零点，不保证唯一；②必须是在闭区间上连续，开区间不行；③f(a)·f(b)<0即两端点函数值异号。该定理常用于证明方程根的存在性。" },
-  { type:"choice", sec:"sec-func", q:"设f(x)为奇函数，g(x)为偶函数，则下列结论正确的是？", options:["f(x)+g(x)为奇函数","f(x)·g(x)为偶函数","f(x)·g(x)为奇函数","f(x)·f(x)为奇函数"], answer:2, explain:"设F(x)=f(x)g(x)，则F(-x)=f(-x)g(-x)=(-f(x))·g(x)=-f(x)g(x)=-F(x)，故f·g为奇函数，即奇×偶=奇，选C。逐一验证：A，F=f+g，F(-x)=-f+g，一般既不等于F也不等于-F，为非奇非偶；B错误；D，F=f·f，F(-x)=(-f)·(-f)=f·f=F，为偶（奇×奇=偶）。运算规律：奇+奇=奇，偶+偶=偶，奇×奇=偶，偶×偶=偶，奇×偶=奇。" },
-  { type:"tf", sec:"sec-limit", q:"在求极限时，等价无穷小可以在加减运算中直接替换。", answer:1, explain:"错误。等价无穷小替换只能用于乘除运算，加减法中直接替换可能出错。原因是相减的两个无穷小可能恰好相消，等价替换会丢失精度。反例：lim(x→0)(tanx-sinx)/x³，若用tanx~x、sinx~x替换分子得0，但正确结果为1/2（用泰勒：tanx=x+x³/3+o(x³)，sinx=x-x³/6+o(x³)，分子=x³/3+x³/6=x³/2，故极限=1/2）。加减中应使用泰勒展开到足够高的同阶。" },
-  { type:"choice", sec:"sec-limit", q:"当x→0时，1-cosx与axᵇ等价，则常数a、b的值为？", options:["a=1/2, b=2","a=1, b=2","a=2, b=1","a=1/2, b=1"], answer:0, explain:"必背等价无穷小：x→0时1-cosx ~ x²/2。若1-cosx与axᵇ等价，则lim(x→0)(1-cosx)/(axᵇ)=1，即lim (x²/2)/(axᵇ)=1。要使该极限为非零常数1，须指数相等b=2，且系数比1/(2a)=1即a=1/2，故选A。也可由泰勒公式cosx=1-x²/2+x⁴/24-o(x⁴)得1-cosx=x²/2+o(x²)~x²/2直接得出。此题型考查等价无穷小的定义与阶的比较。" },
-  { type:"choice", sec:"sec-continuous", q:"函数 f(x)={x+1, x≤0；x-1, x>0} 在 x=0 处的间断点类型是？", options:["可去间断点","跳跃间断点","无穷间断点","连续点"], answer:1, explain:"求左右极限：左极限lim(x→0⁻)f(x)=lim(x+1)=1，右极限lim(x→0⁺)f(x)=lim(x-1)=-1。左右极限都存在但不相等（1≠-1），属于第一类间断点中的跳跃间断点，跳跃量为|1-(-1)|=2。注意f(0)=1恰好等于左极限，但不等于右极限，函数在x=0不连续。分类原则：左右极限都存在→第一类（相等为可去，不等为跳跃）；至少一个不存在→第二类。" },
-  { type:"choice", sec:"sec-limit", q:"极限 lim(x→0) (1/x)·sin(1/x) 的值是？", options:["1","0","e","不存在"], answer:3, explain:"当x→0时1/x→∞，而sin(1/x)在-1与1之间无限振荡，乘积(1/x)sin(1/x)无确定趋势，极限不存在（属第二类振荡/无界型）。严格证明：取子列xₙ=1/(2nπ)，则1/xₙ=2nπ，sin(2nπ)=0，乘积=2nπ·0=0→0；再取子列xₙ=1/(2nπ+π/2)，则sin(1/xₙ)=1，乘积=2nπ+π/2→∞。两个子列趋于不同值，故原极限不存在。注意与lim(x→0)x·sin(1/x)=0区分：后者因|sin(1/x)|≤1且x→0，由夹逼准则得0。" },
+  { type:"choice", sec:"sec-function", q:"函数 f(x) = ln(x²−1) 的定义域是？", options:["(−1,1)","(−∞,−1)∪(1,+∞)","[−1,1]","(−∞,+∞)"], answer:1, explain:"x²−1>0 ⟹ x>1 或 x<−1，定义域为 (−∞,−1)∪(1,+∞)。" },
+  { type:"choice", sec:"sec-function", q:"下列函数中为偶函数的是？", options:["f(x)=x³","f(x)=x²+sin x","f(x)=cos x+x²","f(x)=ln(x+√(1+x²))"], answer:2, explain:"cos(−x)=cos x，(−x)²=x²，故 cos x+x² 为偶函数。A奇，B非奇非偶，D为奇函数（反双曲正弦的变形）。" },
+  { type:"tf", sec:"sec-function", q:"若 f(x) 与 g(x) 都是奇函数，则 f(x)·g(x) 是偶函数。", answer:1, explain:"f(−x)g(−x)=(−f(x))(−g(x))=f(x)g(x)，故乘积为偶函数，命题正确。" },
+  { type:"choice", sec:"sec-limit", q:"lim(x→0) (x·sin(1/x)) 的值为？", options:["1","0","∞","不存在"], answer:1, explain:"|sin(1/x)|≤1，故 |x·sin(1/x)|≤|x|→0，由夹逼准则极限为 0。无穷小×有界量=无穷小。" },
+  { type:"choice", sec:"sec-limit", q:"设 lim(x→x₀) f(x)=A>0，则在 x₀ 的某去心邻域内？", options:["f(x)>0","f(x)≥0","f(x)=A","f(x)<0"], answer:0, explain:"由保号性，A>0 时存在去心邻域使 f(x)>0（取 ε=A/2 即可证 f(x)>A/2>0）。注意是严格大于。" },
+  { type:"tf", sec:"sec-limit", q:"若 f(x) 在 x₀ 去心邻域内 f(x)>0 且 lim f(x)=A，则 A>0。", answer:0, explain:"保号性的逆否只能得 A≥0。反例：f(x)=x²>0（x≠0）但 lim(x→0) x²=0，命题错误。" },
+  { type:"choice", sec:"sec-compute", q:"lim(x→0) (1−cos x)/(x²) = ?", options:["1","1/2","0","2"], answer:1, explain:"1−cos x ~ x²/2，故 (1−cos x)/x² ~ (x²/2)/x² = 1/2。" },
+  { type:"choice", sec:"sec-compute", q:"lim(x→0) (e^x−1−x)/x² = ?", options:["1/2","1/6","1","0"], answer:0, explain:"e^x=1+x+x²/2+o(x²)，e^x−1−x=x²/2+o(x²)，除以 x² 得 1/2。加减项不能用 e^x−1~x 单独替换。" },
+  { type:"tf", sec:"sec-compute", q:"等价无穷小替换可以对加减项中的各项分别替换。", answer:0, explain:"错误。等价无穷小只能替换乘除因子，加减项分别替换可能改变精度导致错误，如 (tan x−sin x)/x³ 中分别替换会得 0，实际为 1/2。" },
+  { type:"choice", sec:"sec-compute", q:"lim(x→∞) (1+2/x)^x = ?", options:["e","e²","e^(1/2)","1"], answer:1, explain:"令 t=x/2，(1+1/t)^(2t)=[(1+1/t)^t]²→e²。" },
+  { type:"tf", sec:"sec-continuous", q:"初等函数在其定义域内处处连续。", answer:1, explain:"正确。初等函数在其定义区间内连续（定义域内每个点都在某定义区间内，故连续）。" },
+  { type:"choice", sec:"sec-continuous", q:"函数 f(x)=x·sin(1/x)（x≠0），f(0)=1，则 x=0 是？", options:["连续点","可去间断点","跳跃间断点","第二类间断点"], answer:1, explain:"lim(x→0) x·sin(1/x)=0（无穷小×有界），f(0)=1，极限存在但不等于函数值，故为可去间断点。" },
+  { type:"tf", sec:"sec-closed", q:"f(x) 在 (a,b) 上连续，则 f 在 (a,b) 上必有界。", answer:0, explain:"错误。反例 f(x)=1/x 在 (0,1) 连续但无界。闭区间+连续才有界。" },
+  { type:"choice", sec:"sec-closed", q:"证明方程 x⁵−3x=1 在 (1,2) 内至少有一个根，需要用？", options:["拉格朗日中值定理","零点定理","罗尔定理","介值定理"], answer:1, explain:"f(x)=x⁵−3x−1 连续，f(1)=1−3−1=−3<0，f(2)=32−6−1=25>0，端点异号，用零点定理。" },
 ] }.questions });

@@ -6,11 +6,11 @@ window.ALL_DATA["pf01"] = Object.assign({
   },
   sections: [
     {
-      id: "sec-main",
+      id: "sec-pattern",
       num: "1.1",
-      title: "核心知识点",
-      kicker: "重点",
-      lead: "从世界格局演变到中国外交方略，把握形政命题主线与答题要点",
+      title: "当代世界经济与政治格局",
+      kicker: "总钥匙",
+      lead: "世界格局是国际力量对比的结构形态，是理解形政问题的“总钥匙”。战后格局经历了从两极到多极的深刻演变。",
       body: `
 <h3 class="sub">一、当代世界经济与政治格局</h3>
 <p>世界格局是国际力量对比的结构形态，是理解形政问题的“总钥匙”。战后格局经历了从两极到多极的深刻演变。</p>
@@ -29,7 +29,15 @@ window.ALL_DATA["pf01"] = Object.assign({
   </tbody>
 </table>
 <div class="callout key">经济上，全球化深入发展但遭遇“逆全球化”挑战，世界经济重心向亚太转移。</div>
-
+      `
+    },
+    {
+      id: "sec-theme",
+      num: "1.2",
+      title: "和平与发展的时代主题",
+      kicker: "高频考点",
+      lead: "邓小平在20世纪80年代作出“和平与发展是当今时代主题”的判断，至今仍是分析国际形势的根本依据。",
+      body: `
 <h3 class="sub">二、和平与发展的时代主题</h3>
 <p>邓小平在20世纪80年代作出“和平与发展是当今时代主题”的判断，至今仍是分析国际形势的根本依据。</p>
 <ul class="fancy">
@@ -38,7 +46,15 @@ window.ALL_DATA["pf01"] = Object.assign({
 </ul>
 <div class="callout tip">两者互为条件：和平是发展的前提，发展是和平的保障，是辨析题与材料题的高频考点。</div>
 <div class="callout warn">易错：时代主题是“和平与发展”，而非“战争与革命”；要区分时代主题与时代特征。</div>
-
+      `
+    },
+    {
+      id: "sec-community",
+      num: "1.3",
+      title: "人类命运共同体与一带一路倡议",
+      kicker: "核心重点",
+      lead: "构建人类命运共同体是习近平外交思想的核心，一带一路是其重要实践平台。",
+      body: `
 <h3 class="sub">三、人类命运共同体理念</h3>
 <p>构建人类命运共同体是习近平外交思想的核心，回答了“建设一个什么样的世界、怎样建设这个世界”的时代之问。</p>
 <h4 class="sub">核心内涵“五个世界”</h4>
@@ -63,7 +79,15 @@ window.ALL_DATA["pf01"] = Object.assign({
   </tbody>
 </table>
 <div class="callout tip">“三共”原则与“五通”是命题热点，常以选择题或材料题考查对应关系。</div>
-
+      `
+    },
+    {
+      id: "sec-relations",
+      num: "1.4",
+      title: "大国关系与中国特色大国外交",
+      kicker: "重要",
+      lead: "中国坚持走和平发展道路，推动构建新型国际关系，发展与各主要力量的关系。",
+      body: `
 <h3 class="sub">五、大国关系：中美、中俄、中欧</h3>
 <table class="cmp">
   <thead><tr><th>关系</th><th>定位</th><th>关键点</th></tr></thead>
@@ -83,7 +107,15 @@ window.ALL_DATA["pf01"] = Object.assign({
   <li>推动构建新型国际关系，核心是“相互尊重、公平正义、合作共赢”。</li>
 </ul>
 <div class="callout key">新型国际关系三原则“相互尊重、公平正义、合作共赢”与命运共同体“五个世界”易混，注意区分层次。</div>
-
+      `
+    },
+    {
+      id: "sec-governance",
+      num: "1.5",
+      title: "全球治理体系变革",
+      kicker: "近年热点",
+      lead: "现行全球治理体系难以适应多极化、全球化新形势，变革势在必行。",
+      body: `
 <h3 class="sub">七、全球治理体系变革</h3>
 <p>现行全球治理体系由二战后西方主导建立，难以适应多极化、全球化新形势，变革势在必行。</p>
 <ol class="fancy">
@@ -94,7 +126,7 @@ window.ALL_DATA["pf01"] = Object.assign({
 </ol>
 <div class="callout tip">“三大全球倡议”是近年新增高频考点，注意区分各自侧重：发展、安全、文明。</div>
 <div class="callout warn">易错：反对的是单边主义、霸权主义，而非反对某一国家；坚持多边主义是基本立场。</div>
-`
+      `
     }
   ],
   hotspots: [
@@ -112,7 +144,7 @@ window.ALL_DATA["pf01"] = Object.assign({
   questions: [
     {
       type: "choice",
-      sec: "sec-main",
+      sec: "sec-community",
       q: "构建人类命运共同体理念的核心要义是建设一个怎样的世界？",
       options: [
         "持久和平、普遍安全、共同繁荣、开放包容、清洁美丽的世界",
@@ -125,7 +157,7 @@ window.ALL_DATA["pf01"] = Object.assign({
     },
     {
       type: "choice",
-      sec: "sec-main",
+      sec: "sec-community",
       q: "“一带一路”建设秉持的核心理念是？",
       options: [
         "共商、共建、共享",
@@ -138,7 +170,7 @@ window.ALL_DATA["pf01"] = Object.assign({
     },
     {
       type: "choice",
-      sec: "sec-main",
+      sec: "sec-relations",
       q: "中国致力于构建的新型大国关系的核心内涵是？",
       options: [
         "不冲突、不对抗、相互尊重、合作共赢",
@@ -151,7 +183,7 @@ window.ALL_DATA["pf01"] = Object.assign({
     },
     {
       type: "tf",
-      sec: "sec-main",
+      sec: "sec-relations",
       q: "中国坚持走和平发展道路，意味着中国在涉及国家主权和领土完整的重大原则问题上会作出让步。",
       options: ["正确", "错误"],
       answer: 1,
@@ -159,7 +191,7 @@ window.ALL_DATA["pf01"] = Object.assign({
     },
     {
       type: "choice",
-      sec: "sec-main",
+      sec: "sec-relations",
       q: "关于中国和平发展道路，下列表述正确的是？",
       options: [
         "和平发展是中国基于自身国情和文化传统作出的战略抉择",
@@ -172,7 +204,7 @@ window.ALL_DATA["pf01"] = Object.assign({
     },
     {
       type: "tf",
-      sec: "sec-main",
+      sec: "sec-community",
       q: "“一带一路”倡议是构建人类命运共同体的重要实践平台。",
       options: ["正确", "错误"],
       answer: 0,

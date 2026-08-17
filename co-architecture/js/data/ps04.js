@@ -3,11 +3,11 @@ window.ALL_DATA["ps04"] = Object.assign({
   meta: { title: "第四章 五位一体总体布局", subtitle: "毛中特 · 考研政治" },
   sections: [
     {
-      id: "sec-main",
+      id: "sec-economy",
       num: "1.1",
-      title: "核心知识点",
+      title: "经济建设：新发展理念与高质量发展",
       kicker: "重点",
-      lead: "本章核心内容概要",
+      lead: "经济建设是“五位一体”的基石，新时代核心是贯彻新发展理念，推动高质量发展，构建新发展格局。",
       body: `
 <h3 class="sub">一、经济建设：新发展理念与高质量发展</h3>
 <p>经济建设是“五位一体”的基石。新时代核心是贯彻<code class="inline">新发展理念</code>，推动高质量发展，构建新发展格局。</p>
@@ -29,7 +29,15 @@ window.ALL_DATA["ps04"] = Object.assign({
   </tbody>
 </table>
 <div class="callout warn">易错：新发展格局≠闭关锁国，国内循环是主体但非唯一；“双循环”强调国内国际相互促进。</div>
-
+      `
+    },
+    {
+      id: "sec-politics",
+      num: "1.2",
+      title: "政治建设：全过程人民民主与法治中国",
+      kicker: "重点",
+      lead: "政治建设根本是坚持党的领导、人民当家作主、依法治国有机统一。",
+      body: `
 <h3 class="sub">二、政治建设：全过程人民民主与法治中国</h3>
 <p>政治建设根本是坚持党的领导、人民当家作主、依法治国有机统一。</p>
 <h4 class="sub">1. 全过程人民民主</h4>
@@ -47,7 +55,15 @@ window.ALL_DATA["ps04"] = Object.assign({
   <li>法治国家、法治政府、法治社会一体建设</li>
 </ol>
 <div class="callout key">十六字方针：科学立法、严格执法、公正司法、全民守法。高频考点，务必记牢。</div>
-
+      `
+    },
+    {
+      id: "sec-culture",
+      num: "1.3",
+      title: "文化建设：文化自信与社会主义核心价值观",
+      kicker: "重点",
+      lead: "文化自信是更基础、更广泛、更深厚的自信，是更基本、更深沉、更持久的力量。",
+      body: `
 <h3 class="sub">三、文化建设：文化自信与社会主义核心价值观</h3>
 <p>文化自信是更基础、更广泛、更深厚的自信，是更基本、更深沉、更持久的力量。</p>
 <h4 class="sub">1. 文化自信的根基</h4>
@@ -66,7 +82,15 @@ window.ALL_DATA["ps04"] = Object.assign({
   </tbody>
 </table>
 <div class="callout warn">易错：24字分三个层面，注意“法治”属社会层面而非公民层面；“爱国”属公民层面。</div>
-
+      `
+    },
+    {
+      id: "sec-society",
+      num: "1.4",
+      title: "社会建设：民生保障与社会治理",
+      kicker: "民生治理",
+      lead: "社会建设聚焦民生保障与社会治理，是人民幸福之基、社会和谐之本。",
+      body: `
 <h3 class="sub">四、社会建设：民生保障与社会治理</h3>
 <h4 class="sub">1. 民生保障</h4>
 <ul class="fancy">
@@ -78,7 +102,15 @@ window.ALL_DATA["ps04"] = Object.assign({
 <h4 class="sub">2. 社会治理格局</h4>
 <p>完善共建共治共享的社会治理制度，构建<code class="inline">党委领导、政府负责、民主协商、社会协同、公众参与、法治保障、科技支撑</code>的社会治理体系。</p>
 <div class="callout tip">社会治理重心在基层，践行“枫桥经验”——小事不出村，大事不出镇，矛盾不上交。</div>
-
+      `
+    },
+    {
+      id: "sec-ecology",
+      num: "1.5",
+      title: "生态文明建设：绿水青山就是金山银山",
+      kicker: "生态",
+      lead: "生态文明建设是关系中华民族永续发展的根本大计，两山论揭示了经济发展与生态保护的辩证关系。",
+      body: `
 <h3 class="sub">五、生态文明建设：绿水青山就是金山银山</h3>
 <p>生态文明建设是关系中华民族永续发展的根本大计。<code class="inline">绿水青山就是金山银山</code>揭示了经济发展与生态保护的辩证关系。</p>
 <h4 class="sub">核心理念</h4>
@@ -92,7 +124,7 @@ window.ALL_DATA["ps04"] = Object.assign({
 </table>
 <div class="callout key">方针：节约优先、保护优先、自然恢复为主。形成节约资源和保护环境的空间格局、产业结构、生产方式、生活方式。</div>
 <div class="callout warn">易错：“两山论”核心是辩证统一而非对立；保护生态就是保护生产力，改善生态就是发展生产力。</div>
-`
+      `
     }
   ],
   hotspots: [
@@ -109,7 +141,7 @@ window.ALL_DATA["ps04"] = Object.assign({
   questions: [
     {
       type: "choice",
-      sec: "sec-main",
+      sec: "sec-economy",
       q: "党的十八届五中全会鲜明提出了创新、协调、绿色、开放、共享的新发展理念。下列关于新发展理念的表述，正确的是：",
       options: [
         "创新发展注重解决发展动力问题，协调发展注重解决发展不平衡问题",
@@ -122,7 +154,7 @@ window.ALL_DATA["ps04"] = Object.assign({
     },
     {
       type: "tf",
-      sec: "sec-main",
+      sec: "sec-economy",
       q: "判断：在新发展理念中，开放发展注重解决的是发展内外联动问题，共享发展注重解决的是社会公平正义问题。",
       options: ["正确", "错误"],
       answer: 0,
@@ -130,7 +162,7 @@ window.ALL_DATA["ps04"] = Object.assign({
     },
     {
       type: "choice",
-      sec: "sec-main",
+      sec: "sec-politics",
       q: "全过程人民民主是社会主义民主政治的本质属性。下列对全过程人民民主的理解，正确的是：",
       options: [
         "全过程人民民主仅体现在人民代表大会制度中，与其他制度无关",
@@ -143,7 +175,7 @@ window.ALL_DATA["ps04"] = Object.assign({
     },
     {
       type: "choice",
-      sec: "sec-main",
+      sec: "sec-politics",
       q: "全过程人民民主把民主选举、民主协商、民主决策、民主管理、民主监督各个环节贯通起来。其中，我国社会主义民主政治的特有形式和独特优势是：",
       options: [
         "民主选举",
@@ -156,7 +188,7 @@ window.ALL_DATA["ps04"] = Object.assign({
     },
     {
       type: "choice",
-      sec: "sec-main",
+      sec: "sec-culture",
       q: "习近平总书记指出：“文化自信，是更基础、更广泛、更深厚的自信，是更基本、更深沉、更持久的力量。”下列关于文化自信的表述，正确的是：",
       options: [
         "文化自信是“四个自信”中最根本的自信，可以替代道路、理论、制度自信",
@@ -169,7 +201,7 @@ window.ALL_DATA["ps04"] = Object.assign({
     },
     {
       type: "choice",
-      sec: "sec-main",
+      sec: "sec-culture",
       q: "中国特色社会主义文化，源自于中华民族五千多年文明历史所孕育的中华优秀传统文化，熔铸于党领导人民在革命、建设、改革中创造的革命文化和社会主义先进文化。下列属于文化自信深厚源泉的是：",
       options: [
         "中华优秀传统文化、革命文化、社会主义先进文化",
@@ -182,7 +214,7 @@ window.ALL_DATA["ps04"] = Object.assign({
     },
     {
       type: "choice",
-      sec: "sec-main",
+      sec: "sec-ecology",
       q: "“绿水青山就是金山银山”这一科学论断是习近平总书记在浙江工作期间提出的。该论断首次提出于浙江省湖州市安吉县余村，其提出时间是：",
       options: [
         "2003年8月15日",
@@ -195,7 +227,7 @@ window.ALL_DATA["ps04"] = Object.assign({
     },
     {
       type: "tf",
-      sec: "sec-main",
+      sec: "sec-ecology",
       q: "判断：“两山论”中“绿水青山就是金山银山”的含义是，保护生态环境与发展经济相互对立，只要保护好生态环境就无需发展经济。",
       options: ["正确", "错误"],
       answer: 1,

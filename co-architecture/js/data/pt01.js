@@ -7,11 +7,11 @@ window.ALL_DATA["pt01"] = Object.assign({
 
   sections: [
     {
-      id: "sec-main",
+      id: "sec-ideal",
       num: "1.1",
-      title: "核心知识点",
+      title: "理想信念与爱国主义",
       kicker: "重点",
-      lead: "理想信念、爱国主义、核心价值观、道德建设、法治思维与宪法权威，六大主线一网打尽。",
+      lead: "理想以信念为支撑，信念以理想为方向；共同理想与远大理想辩证统一，爱国主义是民族精神的核心。",
       body: `
 <h3 class="sub">一、理想信念：人生的精神支柱</h3>
 <p>理想是人们在实践中形成的、有可能实现的、对未来社会和自身发展的向往与追求，是<em>世界观、人生观、价值观</em>在奋斗目标上的集中体现。信念则是认知、情感与意志的融合，是把某种主张奉为真理并身体力行的精神状态。理想信念指引奋斗目标、提供前进动力、提升精神境界。</p>
@@ -54,7 +54,15 @@ window.ALL_DATA["pt01"] = Object.assign({
 </div>
 
 <p>在当代中国，爱国主义与<strong>爱社会主义</strong>相统一。新时代爱国主义的基本要求：坚持爱国、爱党、爱社会主义相统一；维护祖国统一和民族团结；尊重和传承中华民族历史和文化；立足民族又面向世界。</p>
-
+`,
+    },
+    {
+      id: "sec-values",
+      num: "1.2",
+      title: "社会主义核心价值观",
+      kicker: "重点",
+      lead: "国家、社会、公民三个层面的价值要求融为一体，回答建设什么样的国家、社会，培育什么样的公民。",
+      body: `
 <h3 class="sub">三、社会主义核心价值观：三个层面</h3>
 <p>社会主义核心价值观把国家、社会、公民三个层面的价值要求融为一体，回答了<strong>建设什么样的国家、建设什么样的社会、培育什么样的公民</strong>的重大问题。</p>
 
@@ -68,7 +76,15 @@ window.ALL_DATA["pt01"] = Object.assign({
 <div class="callout key"><span class="callout-title">必背</span>
 <p>12 个词、24 个字，分清“哪个词属于哪个层面”是高频考点：<code class="inline">富强民主文明和谐</code>（国家）、<code class="inline">自由平等公正法治</code>（社会）、<code class="inline">爱国敬业诚信友善</code>（公民）。</p>
 </div>
-
+`,
+    },
+    {
+      id: "sec-morality",
+      num: "1.3",
+      title: "道德建设",
+      kicker: "重点",
+      lead: "以为人民服务为核心、以集体主义为原则，全面推进社会公德、职业道德、家庭美德、个人品德建设。",
+      body: `
 <h3 class="sub">四、道德建设：四大领域</h3>
 <p>社会主义道德建设以<strong>为人民服务</strong>为核心、以<strong>集体主义</strong>为原则。公民道德建设要全面推进社会公德、职业道德、家庭美德、个人品德建设，即“四德”。</p>
 
@@ -83,7 +99,15 @@ window.ALL_DATA["pt01"] = Object.assign({
 <div class="callout warn"><span class="callout-title">易混点</span>
 <p>“四德”中，<strong>个人品德</strong>处于基础性地位，是其他三德的内化与升华；社会公德则是公民在社会交往和公共生活中应遵守的行为准则。注意区分“核心（为人民服务）”与“原则（集体主义）”。</p>
 </div>
-
+`,
+    },
+    {
+      id: "sec-law",
+      num: "1.4",
+      title: "法治思维与宪法",
+      kicker: "重点",
+      lead: "法治思维区别于人治思维，强调规则之治、权力制约、正当程序；宪法是国家的根本大法，效力最高。",
+      body: `
 <h3 class="sub">五、法治思维与法律权威</h3>
 <p>法治思维是以法治理念为基础、以法律为依据，运用法律原则和逻辑分析问题的思维方式，区别于<strong>人治思维</strong>，强调规则之治、权力制约、正当程序。</p>
 
@@ -164,7 +188,7 @@ window.ALL_DATA["pt01"] = Object.assign({
 }, { quiz: { questions: [
   {
     type: "choice",
-    sec: "sec-main",
+    sec: "sec-ideal",
     q: "关于理想与信念的关系，下列表述正确的是？",
     options: [
       "理想是信念的基础和支撑",
@@ -177,7 +201,7 @@ window.ALL_DATA["pt01"] = Object.assign({
   },
   {
     type: "tf",
-    sec: "sec-main",
+    sec: "sec-ideal",
     q: "现阶段我国人民的共同理想是实现共产主义，中国共产党人的远大理想是建设和发展中国特色社会主义。",
     options: ["正确", "错误"],
     answer: 1,
@@ -185,7 +209,7 @@ window.ALL_DATA["pt01"] = Object.assign({
   },
   {
     type: "choice",
-    sec: "sec-main",
+    sec: "sec-ideal",
     q: "爱国主义基本内涵中，属于最高层次、是爱祖国的深化与升华的是？",
     options: [
       "爱祖国的大好河山",
@@ -198,7 +222,7 @@ window.ALL_DATA["pt01"] = Object.assign({
   },
   {
     type: "choice",
-    sec: "sec-main",
+    sec: "sec-ideal",
     q: "新时代爱国主义的基本要求，下列表述错误的是？",
     options: [
       "坚持爱国、爱党、爱社会主义相统一",
@@ -211,7 +235,7 @@ window.ALL_DATA["pt01"] = Object.assign({
   },
   {
     type: "choice",
-    sec: "sec-main",
+    sec: "sec-values",
     q: "社会主义核心价值观中，属于社会层面价值取向的是？",
     options: [
       "富强、民主、文明、和谐",
@@ -224,7 +248,7 @@ window.ALL_DATA["pt01"] = Object.assign({
   },
   {
     type: "choice",
-    sec: "sec-main",
+    sec: "sec-morality",
     q: "在“四德”建设中，处于基础性地位、是其他三德内化与升华的是？",
     options: [
       "社会公德",
@@ -237,7 +261,7 @@ window.ALL_DATA["pt01"] = Object.assign({
   },
   {
     type: "choice",
-    sec: "sec-main",
+    sec: "sec-law",
     q: "下列各项中，不属于法治思维基本内容的是？",
     options: [
       "法律至上",
@@ -250,7 +274,7 @@ window.ALL_DATA["pt01"] = Object.assign({
   },
   {
     type: "tf",
-    sec: "sec-main",
+    sec: "sec-law",
     q: "法治思维强调权利保障，公民享有宪法和法律赋予的权利，同时必须履行宪法和法律规定的义务。",
     options: ["正确", "错误"],
     answer: 0,

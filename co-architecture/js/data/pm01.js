@@ -6,35 +6,57 @@ window.ALL_DATA["pm01"] = Object.assign({
   },
   sections: [
     {
-      id: "sec-main",
+      id: "sec-basic",
       num: "1.1",
-      title: "核心知识点",
+      title: "哲学基本问题与唯物唯心",
       kicker: "重点",
-      lead: "本章核心内容概要",
+      lead: "从哲学基本问题切入，辨析唯物主义与唯心主义的各种历史形态",
       body: `<h3 class="sub">一、哲学基本问题</h3>
 <p>恩格斯明确指出，<code class="inline">思维和存在的关系问题</code>是哲学的基本问题，它包含相互联系的两个方面：</p>
 <ul class="fancy">
-  <li><strong>第一方面：何者为第一性</strong>——即物质与意识谁决定谁。这是划分<em>唯物主义</em>与<em>唯心主义</em>的唯一标准。</li>
-  <li><strong>第二方面：能否同一（能否认识）</strong>——即思维能否正确反映存在。由此划分<em>可知论</em>与<em>不可知论</em>。</li>
+  <li><strong>第一方面：何者为第一性</strong>——即物质与意识谁决定谁。这是划分<strong>唯物主义</strong>与<strong>唯心主义</strong>的唯一标准。</li>
+  <li><strong>第二方面：能否同一（能否认识）</strong>——即思维能否正确反映存在。由此划分<strong>可知论</strong>与<strong>不可知论</strong>。</li>
 </ul>
 <div class="callout key"><span class="callout-title">考点速记</span><p>第一性问题划分唯物与唯心，认识论问题划分可知与不可知，两个标准不可混用。</p></div>
 
 <h3 class="sub">二、唯物主义与唯心主义</h3>
 <h4 class="sub">唯物主义的三种历史形态</h4>
 <table class="cmp">
-  <tr><th>形态</th><th>核心观点</th><th>主要局限</th></tr>
-  <tr><td>古代朴素唯物主义</td><td>把物质归结为一种或几种具体实物（水、火、气等）</td><td>直观猜测，缺乏科学依据</td></tr>
-  <tr><td>近代形而上学唯物主义</td><td>把物质归结为原子，具有机械性、形而上学性</td><td>孤立静止看世界，不彻底</td></tr>
-  <tr><td>辩证唯物主义与历史唯物主义</td><td>物质是客观实在，坚持辩证法，科学而彻底</td><td>——</td></tr>
+  <thead><tr><th>形态</th><th>核心观点</th><th>主要局限</th></tr></thead>
+  <tbody>
+    <tr><td>古代朴素唯物主义</td><td>把物质归结为一种或几种具体实物（水、火、气等）</td><td>直观猜测，缺乏科学依据</td></tr>
+    <tr><td>近代形而上学唯物主义</td><td>把物质归结为原子，具有机械性、形而上学性</td><td>孤立静止看世界，不彻底</td></tr>
+    <tr><td>辩证唯物主义与历史唯物主义</td><td>物质是客观实在，坚持辩证法，科学而彻底</td><td>——</td></tr>
+  </tbody>
 </table>
 <h4 class="sub">唯心主义的两种形态</h4>
 <ul class="fancy">
   <li><strong>主观唯心主义</strong>：把主观精神（人的感觉、意志、心）当作世界本原，如"存在即被感知""心外无物"。</li>
   <li><strong>客观唯心主义</strong>：把某种客观精神（理念、绝对精神、理）当作世界本原，如"理在事先""上帝创世"。</li>
 </ul>
-<div class="callout warn"><span class="callout-title">易错提示</span><p>区分主客观唯心的关键，看本原是"人的精神"还是"独立于人的客观精神"，切忌凭直觉判断。</p></div>
-
-<h3 class="sub">三、辩证法：两大特征</h3>
+<div class="callout warn"><span class="callout-title">易错提示</span><p>区分主客观唯心的关键，看本原是"人的精神"还是"独立于人的客观精神"，切忌凭直觉判断。</p></div>`
+    },
+    {
+      id: "sec-matter",
+      num: "1.2",
+      title: "物质观与意识观",
+      kicker: "重点",
+      lead: "物质决定意识，意识对物质具有能动作用",
+      body: `<h3 class="sub">六、物质与意识</h3>
+<p>辩证唯物主义认为，<code class="inline">物质决定意识，意识对物质具有能动作用</code>。</p>
+<ul class="fancy">
+  <li><strong>物质决定意识</strong>：意识是物质世界长期发展的产物，是人脑的机能，是客观存在的主观映象。</li>
+  <li><strong>意识的能动性</strong>：具有目的性、计划性与创造性，能指导人们改造世界，并调节控制人体生理活动。</li>
+</ul>
+<div class="callout key"><span class="callout-title">高频考点</span><p>既要反对夸大意识作用的唯心主义，也要反对抹杀意识能动性的形而上学，坚持二者辩证统一。</p></div>`
+    },
+    {
+      id: "sec-dialectics",
+      num: "1.3",
+      title: "唯物辩证法的总特征与三大规律",
+      kicker: "重点",
+      lead: "联系与发展两大特征，及三大规律各自揭示的内容",
+      body: `<h3 class="sub">三、辩证法：两大特征</h3>
 <ol class="fancy">
   <li><strong>普遍联系</strong>：事物内部及事物之间相互影响、相互制约，联系具有客观性、普遍性、多样性、条件性。</li>
   <li><strong>永恒发展</strong>：事物的前进性运动，实质是<code class="inline">新事物的产生和旧事物的灭亡</code>。</li>
@@ -42,29 +64,29 @@ window.ALL_DATA["pm01"] = Object.assign({
 
 <h3 class="sub">四、辩证法：三大规律</h3>
 <table class="cmp">
-  <tr><th>规律</th><th>揭示的内容</th><th>地位与表现</th></tr>
-  <tr><td>对立统一规律</td><td>事物发展的源泉与动力</td><td>辩证法的核心、实质与关键</td></tr>
-  <tr><td>质量互变规律</td><td>事物发展的状态与过程</td><td>量变—质变—新的量变</td></tr>
-  <tr><td>否定之否定规律</td><td>事物发展的方向与道路</td><td>螺旋上升、波浪式前进</td></tr>
+  <thead><tr><th>规律</th><th>揭示的内容</th><th>地位与表现</th></tr></thead>
+  <tbody>
+    <tr><td>对立统一规律</td><td>事物发展的源泉与动力</td><td>辩证法的核心、实质与关键</td></tr>
+    <tr><td>质量互变规律</td><td>事物发展的状态与过程</td><td>量变—质变—新的量变</td></tr>
+    <tr><td>否定之否定规律</td><td>事物发展的方向与道路</td><td>螺旋上升、波浪式前进</td></tr>
+  </tbody>
 </table>
-<div class="callout tip"><span class="callout-title">解题口诀</span><p>对立统一讲"动力"、质量互变讲"状态"、否定之否定讲"方向"，三者各司其职。</p></div>
-
-<h3 class="sub">五、五对基本范畴</h3>
+<div class="callout tip"><span class="callout-title">解题口诀</span><p>对立统一讲"动力"、质量互变讲"状态"、否定之否定讲"方向"，三者各司其职。</p></div>`
+    },
+    {
+      id: "sec-category",
+      num: "1.4",
+      title: "唯物辩证法的五对基本范畴",
+      kicker: "难点",
+      lead: "五对范畴分别揭示事物联系与发展的不同侧面",
+      body: `<h3 class="sub">五、五对基本范畴</h3>
 <ul class="fancy">
   <li><strong>原因与结果</strong>：揭示事物前后相继、引起与被引起的关系。</li>
   <li><strong>必然性与偶然性</strong>：揭示事物发生、发展和灭亡的不同趋势。</li>
   <li><strong>可能性与现实性</strong>：揭示事物发展的过去、现在与未来。</li>
   <li><strong>内容与形式</strong>：内容决定形式，形式反作用于内容。</li>
   <li><strong>本质与现象</strong>：本质是内在的，现象是外在的，现象表现本质。</li>
-</ul>
-
-<h3 class="sub">六、物质与意识</h3>
-<p>辩证唯物主义认为，<code class="inline">物质决定意识，意识对物质具有能动作用</code>。</p>
-<ul class="fancy">
-  <li><strong>物质决定意识</strong>：意识是物质世界长期发展的产物，是人脑的机能，是客观存在的主观映象。</li>
-  <li><strong>意识的能动性</strong>：具有目的性、计划性与创造性，能指导人们改造世界，并调节控制人体生理活动。</li>
-</ul>
-<div class="callout key"><span class="callout-title">高频考点</span><p>既要反对夸大意识作用的唯心主义，也要反对抹杀意识能动性的形而上学，坚持二者辩证统一。</p></div>`,
+</ul>`
     },
   ],
   hotspots: [
@@ -114,7 +136,7 @@ window.ALL_DATA["pm01"] = Object.assign({
   questions: [
     {
       type: "choice",
-      sec: "sec-main",
+      sec: "sec-basic",
       q: "恩格斯指出，哲学基本问题是思维和存在的关系问题。这一问题包括两个方面，其中第一个方面是：",
       options: [
         "A. 思维和存在何者为第一性的问题",
@@ -127,7 +149,7 @@ window.ALL_DATA["pm01"] = Object.assign({
     },
     {
       type: "choice",
-      sec: "sec-main",
+      sec: "sec-basic",
       q: "古代朴素唯物主义在物质观上的主要特征是：",
       options: [
         "A. 把物质归结为原子这种不可分割的最小微粒",
@@ -140,7 +162,7 @@ window.ALL_DATA["pm01"] = Object.assign({
     },
     {
       type: "choice",
-      sec: "sec-main",
+      sec: "sec-basic",
       q: "“存在即被感知”这一哲学命题属于：",
       options: [
         "A. 主观唯心主义",
@@ -153,7 +175,7 @@ window.ALL_DATA["pm01"] = Object.assign({
     },
     {
       type: "choice",
-      sec: "sec-main",
+      sec: "sec-dialectics",
       q: "在唯物辩证法的三大基本规律中，揭示事物发展的源泉和动力的规律是：",
       options: [
         "A. 对立统一规律",
@@ -166,7 +188,7 @@ window.ALL_DATA["pm01"] = Object.assign({
     },
     {
       type: "choice",
-      sec: "sec-main",
+      sec: "sec-matter",
       q: "列宁指出：“物质是标志客观实在的哲学范畴，这种客观实在是人通过感觉感知的。”这一定义主要说明物质的唯一特性是：",
       options: [
         "A. 可知性",
@@ -179,7 +201,7 @@ window.ALL_DATA["pm01"] = Object.assign({
     },
     {
       type: "choice",
-      sec: "sec-main",
+      sec: "sec-dialectics",
       q: "“不积跬步，无以至千里；不积小流，无以成江海。”这句话蕴含的辩证法道理是：",
       options: [
         "A. 量变是质变的必要准备",
@@ -192,7 +214,7 @@ window.ALL_DATA["pm01"] = Object.assign({
     },
     {
       type: "tf",
-      sec: "sec-main",
+      sec: "sec-basic",
       q: "“世界上只有尚未认识之物，没有不可认识之物”，这一观点坚持了可知论，是正确的。",
       options: ["正确", "错误"],
       answer: 0,
@@ -200,7 +222,7 @@ window.ALL_DATA["pm01"] = Object.assign({
     },
     {
       type: "tf",
-      sec: "sec-main",
+      sec: "sec-matter",
       q: "“意识是物质世界长期发展的产物，是人脑的机能，是客观存在的主观映象。”这一对意识本质的概括是正确的。",
       options: ["正确", "错误"],
       answer: 0,

@@ -3,11 +3,11 @@ window.ALL_DATA["pm02"] = Object.assign({
   meta: { title: "第二章 认识论", subtitle: "马原 · 考研政治" },
   sections: [
     {
-      id: "sec-main",
+      id: "sec-practice",
       num: "1.1",
-      title: "核心知识点",
-      kicker: "重点",
-      lead: "本章核心内容概览",
+      title: "实践是认识的基础",
+      kicker: "首要观点",
+      lead: "实践是认识的基础，对认识具有决定作用，这是马克思主义认识论的首要的基本观点。",
       body: `<h3 class="sub">一、实践是认识的基础</h3>
 <p>实践是认识的<strong>基础</strong>，对认识具有决定作用，这是马克思主义认识论的首要的基本观点。马克思主义认识论是能动的革命的反映论，它把实践引入认识论，把辩证法应用于反映论。</p>
 <h4 class="sub">实践对认识的四个决定作用</h4>
@@ -22,9 +22,15 @@ window.ALL_DATA["pm02"] = Object.assign({
 </table>
 <callout class="key">重点：实践是认识的来源、动力、目的和检验标准，四者缺一不可，是高频考点。</callout>
 <callout class="warn">易错：不能说“认识来源于大脑”“认识来源于书本”，书本知识是间接经验，归根到底仍来自实践。</callout>
-<callout class="tip">补充：承认实践是认识的基础，并不否认学习间接经验的重要性；直接经验和间接经验是源与流的关系。</callout>
-
-<h3 class="sub">二、认识的两次飞跃</h3>
+<callout class="tip">补充：承认实践是认识的基础，并不否认学习间接经验的重要性；直接经验和间接经验是源与流的关系。</callout>`
+    },
+    {
+      id: "sec-leap",
+      num: "1.2",
+      title: "认识的两次飞跃",
+      kicker: "核心机制",
+      lead: "认识的发展要经历两次飞跃：感性认识到理性认识，理性认识回到实践，第二次飞跃更重要。",
+      body: `<h3 class="sub">二、认识的两次飞跃</h3>
 <p>认识的发展要经历两次飞跃：<code class="inline">感性认识→理性认识</code>（第一次飞跃）和<code class="inline">理性认识→实践</code>（第二次飞跃）。</p>
 <h4 class="sub">第一次飞跃：感性认识到理性认识</h4>
 <ul class="fancy">
@@ -39,9 +45,15 @@ window.ALL_DATA["pm02"] = Object.assign({
 <li>实现条件：理论要正确；要与具体实践相结合；要为群众所掌握并转化为群众的行动。</li>
 </ol>
 <callout class="tip">记忆口诀：感性反映“现象”，理性反映“本质”；第一次飞跃靠“材料＋加工”，第二次飞跃靠“理论＋结合＋群众”。</callout>
-<callout class="warn">易错：感性认识和理性认识相互渗透、相互包含，不能把它们截然分开；理性认识依赖感性认识，感性认识有待于发展到理性认识。</callout>
-
-<h3 class="sub">三、真理的客观性、绝对性、相对性</h3>
+<callout class="warn">易错：感性认识和理性认识相互渗透、相互包含，不能把它们截然分开；理性认识依赖感性认识，感性认识有待于发展到理性认识。</callout>`
+    },
+    {
+      id: "sec-truth",
+      num: "1.3",
+      title: "真理及其检验标准",
+      kicker: "重点",
+      lead: "真理具有客观性、绝对性和相对性，真理与谬误在一定范围内相互转化，实践是检验真理的唯一标准。",
+      body: `<h3 class="sub">三、真理的客观性、绝对性、相对性</h3>
 <table class="cmp">
 <thead><tr><th>属性</th><th>含义</th><th>表现</th></tr></thead>
 <tbody>
@@ -63,9 +75,15 @@ window.ALL_DATA["pm02"] = Object.assign({
 
 <h3 class="sub">五、实践是检验真理的唯一标准</h3>
 <p>这由真理的本性和实践的特点共同决定。真理的本性是主观与客观相符合；实践具有<strong>直接现实性</strong>，能把主观认识与客观现实联系起来加以对照。这是检验真理的<code class="inline">唯一标准</code>，逻辑证明只是辅助手段，不能代替实践。</p>
-<callout class="key">重点：实践标准的确定性——只有实践才是标准，归根到底都能检验；实践标准的不确定性——一定历史阶段的具体实践有局限，不能完全检验一切认识。</callout>
-
-<h3 class="sub">六、价值及其客观性、主体性</h3>
+<callout class="key">重点：实践标准的确定性——只有实践才是标准，归根到底都能检验；实践标准的不确定性——一定历史阶段的具体实践有局限，不能完全检验一切认识。</callout>`
+    },
+    {
+      id: "sec-value",
+      num: "1.4",
+      title: "真理与价值的统一",
+      kicker: "重要",
+      lead: "价值是客体对主体需要的满足关系，真理原则与价值原则在实践中统一。",
+      body: `<h3 class="sub">六、价值及其客观性、主体性</h3>
 <p>价值是客体对主体需要的满足关系，具有客观性和主体性。</p>
 <table class="cmp">
 <thead><tr><th>属性</th><th>含义</th></tr></thead>
@@ -95,7 +113,7 @@ window.ALL_DATA["pm02"] = Object.assign({
   questions: [
     {
       type: "choice",
-      sec: "sec-main",
+      sec: "sec-practice",
       q: "马克思主义认识论认为，认识的产生和发展归根到底是由什么决定的？",
       options: [
         "客观事物的存在和发展",
@@ -108,7 +126,7 @@ window.ALL_DATA["pm02"] = Object.assign({
     },
     {
       type: "tf",
-      sec: "sec-main",
+      sec: "sec-leap",
       q: "认识过程中的两次飞跃，第一次是从感性认识到理性认识，第二次是从理性认识回到实践。",
       options: ["正确", "错误"],
       answer: 0,
@@ -116,7 +134,7 @@ window.ALL_DATA["pm02"] = Object.assign({
     },
     {
       type: "choice",
-      sec: "sec-main",
+      sec: "sec-leap",
       q: "实现从感性认识到理性认识飞跃必须具备的两个条件是？",
       options: [
         "掌握丰富真实的感性材料和运用科学的思维方法",
@@ -129,7 +147,7 @@ window.ALL_DATA["pm02"] = Object.assign({
     },
     {
       type: "choice",
-      sec: "sec-main",
+      sec: "sec-truth",
       q: "关于真理的绝对性和相对性的关系，下列说法正确的是",
       options: [
         "绝对真理和相对真理是两种不同的真理",
@@ -142,7 +160,7 @@ window.ALL_DATA["pm02"] = Object.assign({
     },
     {
       type: "choice",
-      sec: "sec-main",
+      sec: "sec-truth",
       q: "真理最根本的属性是",
       options: [
         "主观性",
@@ -155,7 +173,7 @@ window.ALL_DATA["pm02"] = Object.assign({
     },
     {
       type: "choice",
-      sec: "sec-main",
+      sec: "sec-truth",
       q: "实践之所以是检验真理的唯一标准，其决定性原因是",
       options: [
         "实践是客观的物质性活动",
@@ -168,7 +186,7 @@ window.ALL_DATA["pm02"] = Object.assign({
     },
     {
       type: "choice",
-      sec: "sec-main",
+      sec: "sec-value",
       q: "真理与价值在实践基础上的统一，表现为",
       options: [
         "真理和价值是同一概念",
@@ -181,7 +199,7 @@ window.ALL_DATA["pm02"] = Object.assign({
     },
     {
       type: "tf",
-      sec: "sec-main",
+      sec: "sec-value",
       q: "真理尺度和价值尺度在实践中是统一的，任何成功的实践都体现了真理与价值的统一。",
       options: ["正确", "错误"],
       answer: 0,

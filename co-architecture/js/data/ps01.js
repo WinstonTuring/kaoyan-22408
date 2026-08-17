@@ -3,12 +3,12 @@ window.ALL_DATA["ps01"] = Object.assign({
   meta: { title: "第一章 毛泽东思想", subtitle: "毛中特 · 考研政治" },
   sections: [
     {
-      id: "sec-main",
+      id: "sec-formation",
       num: "1.1",
-      title: "核心知识点",
+      title: "毛泽东思想的形成与发展",
       kicker: "重点",
-      lead: "本章核心内容概要：形成发展、活的灵魂、总路线、三大法宝",
-      body: `<h3 class="sub">一、毛泽东思想的形成发展</h3>
+      lead: "四个发展阶段与标志性著作的对应关系是选择题命题富矿",
+      body: `<h3 class="sub">毛泽东思想的形成发展</h3>
 <p>毛泽东思想是马克思主义中国化的第一次历史性飞跃，经历萌芽、形成、成熟、继续发展四个阶段，各阶段的标志性著作是选择题高频考点。</p>
 <table class="cmp">
 <thead><tr><th>阶段</th><th>时期</th><th>标志著作</th><th>主要内容</th></tr></thead>
@@ -20,8 +20,15 @@ window.ALL_DATA["ps01"] = Object.assign({
 </tbody>
 </table>
 <div class="callout key"><span class="callout-title">记忆口诀</span>萌芽大革命、形成土地革命、成熟抗战、继续发展解放战争。阶段与著作一一对应是命题富矿。</div>
-
-<h3 class="sub">二、毛泽东思想活的灵魂</h3>
+<div class="callout tip"><span class="callout-title">考点聚焦</span>毛泽东思想的成熟以新民主主义理论的系统阐述为标志，1945年中共七大正式确立毛泽东思想为党的指导思想并写入党章，这是形成发展线索中的关键节点。</div>`
+    },
+    {
+      id: "sec-content",
+      num: "1.2",
+      title: "主要内容与活的灵魂",
+      kicker: "重点",
+      lead: "活的灵魂三个基本方面及其地位表述，实事求是是精髓",
+      body: `<h3 class="sub">毛泽东思想活的灵魂</h3>
 <p>1981年《关于建国以来党的若干历史问题的决议》将毛泽东思想<code class="inline">活的灵魂</code>概括为三个基本方面，三者的地位表述是易错点。</p>
 <table class="cmp">
 <thead><tr><th>基本方面</th><th>核心内涵</th><th>地位</th></tr></thead>
@@ -37,9 +44,15 @@ window.ALL_DATA["ps01"] = Object.assign({
 <li>群众路线是实事求是在工作中的具体运用</li>
 <li>独立自主是实事求是在对外关系上的必然要求</li>
 </ol>
-<div class="callout tip"><span class="callout-title">应试技巧</span>考试常考“精髓”对应实事求是，务必牢记这一对应关系。</div>
-
-<h3 class="sub">三、新民主主义革命总路线</h3>
+<div class="callout tip"><span class="callout-title">应试技巧</span>考试常考“精髓”对应实事求是，务必牢记这一对应关系。</div>`
+    },
+    {
+      id: "sec-revolution",
+      num: "1.3",
+      title: "新民主主义革命总路线",
+      kicker: "重点",
+      lead: "一领导、三对象、一动力，革命性质与总路线要点",
+      body: `<h3 class="sub">新民主主义革命总路线</h3>
 <p>1948年《在晋绥干部会议上的讲话》完整表述总路线：<code class="inline">无产阶级领导的，人民大众的，反对帝国主义、封建主义和官僚资本主义的革命</code>。</p>
 <table class="cmp">
 <thead><tr><th>要素</th><th>含义</th><th>地位</th></tr></thead>
@@ -56,9 +69,15 @@ window.ALL_DATA["ps01"] = Object.assign({
 <li>封建主义：经济落后和政治民主化的主要障碍</li>
 <li>官僚资本主义：依附帝国主义、勾结封建势力的买办资本</li>
 </ul>
-<div class="callout warn"><span class="callout-title">易错提醒</span>革命反对的是<code class="inline">官僚资本主义</code>而非一般资本主义，民族资产阶级是革命动力而非对象。</div>
-
-<h3 class="sub">四、新民主主义革命基本经验</h3>
+<div class="callout warn"><span class="callout-title">易错提醒</span>革命反对的是<code class="inline">官僚资本主义</code>而非一般资本主义，民族资产阶级是革命动力而非对象。</div>`
+    },
+    {
+      id: "sec-fabao",
+      num: "1.4",
+      title: "新民主主义革命基本经验",
+      kicker: "重点",
+      lead: "三大法宝及其关系，统一战线与武装斗争经验",
+      body: `<h3 class="sub">新民主主义革命基本经验</h3>
 <p>1939年《〈共产党人〉发刊词》总结<code class="inline">三大法宝</code>：统一战线、武装斗争、党的建设。</p>
 <table class="cmp">
 <thead><tr><th>法宝</th><th>核心内容</th><th>地位</th></tr></thead>
@@ -98,7 +117,7 @@ window.ALL_DATA["ps01"] = Object.assign({
   questions: [
     {
       type: "choice",
-      sec: "sec-main",
+      sec: "sec-content",
       q: "毛泽东思想的精髓是？",
       options: ["实事求是", "群众路线", "独立自主", "武装斗争"],
       answer: 0,
@@ -106,7 +125,7 @@ window.ALL_DATA["ps01"] = Object.assign({
     },
     {
       type: "choice",
-      sec: "sec-main",
+      sec: "sec-content",
       q: "毛泽东思想群众路线的核心内容是？",
       options: ["一切从实际出发，理论联系实际", "一切为了群众，一切依靠群众", "独立自主，自力更生", "从群众中来，到群众中去"],
       answer: 1,
@@ -114,7 +133,7 @@ window.ALL_DATA["ps01"] = Object.assign({
     },
     {
       type: "tf",
-      sec: "sec-main",
+      sec: "sec-content",
       q: "独立自主是毛泽东思想的精髓。",
       options: ["正确", "错误"],
       answer: 1,
@@ -122,7 +141,7 @@ window.ALL_DATA["ps01"] = Object.assign({
     },
     {
       type: "choice",
-      sec: "sec-main",
+      sec: "sec-revolution",
       q: "新民主主义革命的对象是？",
       options: ["帝国主义、封建主义、资本主义", "帝国主义、封建主义、官僚资本主义", "帝国主义、官僚资本主义、民族资本主义", "封建主义、官僚资本主义、富农经济"],
       answer: 1,
@@ -130,7 +149,7 @@ window.ALL_DATA["ps01"] = Object.assign({
     },
     {
       type: "choice",
-      sec: "sec-main",
+      sec: "sec-revolution",
       q: "新民主主义革命的领导阶级是？",
       options: ["农民阶级", "资产阶级", "无产阶级", "城市小资产阶级"],
       answer: 2,
@@ -138,7 +157,7 @@ window.ALL_DATA["ps01"] = Object.assign({
     },
     {
       type: "tf",
-      sec: "sec-main",
+      sec: "sec-revolution",
       q: "新民主主义革命实质上就是无产阶级社会主义革命。",
       options: ["正确", "错误"],
       answer: 1,
@@ -146,7 +165,7 @@ window.ALL_DATA["ps01"] = Object.assign({
     },
     {
       type: "choice",
-      sec: "sec-main",
+      sec: "sec-fabao",
       q: "1939年毛泽东在《〈共产党人〉发刊词》中总结的中国革命战胜敌人的“三大法宝”是？",
       options: ["统一战线、武装斗争、土地革命", "统一战线、武装斗争、党的建设", "武装斗争、土地革命、根据地建设", "党的建设、群众路线、武装斗争"],
       answer: 1,
@@ -154,7 +173,7 @@ window.ALL_DATA["ps01"] = Object.assign({
     },
     {
       type: "choice",
-      sec: "sec-main",
+      sec: "sec-fabao",
       q: "在中国革命“三大法宝”中，党的建设被比喻为？",
       options: ["战胜敌人的两个基本武器之一", "掌握武器以实行对敌冲锋陷阵的英勇战士", "中国革命的主要斗争形式", "统一战线中无产阶级的中心问题"],
       answer: 1,

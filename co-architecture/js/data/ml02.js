@@ -3,11 +3,11 @@ window.ALL_DATA["ml02"] = Object.assign({
   meta: { title: "第二章 矩阵", subtitle: "线性代数 · 考研数学一" },
   sections: [
     {
-      id: "sec-main",
-      num: "1.1",
-      title: "核心知识点",
-      kicker: "重点",
-      lead: "本章核心内容概要",
+      id: "sec-basic",
+      num: "2.1",
+      title: "矩阵的概念与运算",
+      kicker: "基础",
+      lead: "矩阵的加法、数乘、乘法与转置是矩阵运算的基石，其中乘法的不交换性是高频易错点。",
       body: `
 <h3 class="sub">一、矩阵的基本运算</h3>
 <p>记 <code class="inline">A=(a<sub>ij</sub>)<sub>m×n</sub></code>，主要运算如下：</p>
@@ -20,7 +20,15 @@ window.ALL_DATA["ml02"] = Object.assign({
 
 <h4 class="sub">转置与重要公式</h4>
 <p>转置 <code class="inline">A<sup>T</sup></code> 即行列互换（<code class="inline">A<sup>T</sup>=A</code> 对称、<code class="inline">A<sup>T</sup>=-A</code> 反对称）。关键公式：<code class="inline">(A<sup>T</sup>)<sup>T</sup>=A</code>、<code class="inline">(A+B)<sup>T</sup>=A<sup>T</sup>+B<sup>T</sup></code>、<code class="inline">(AB)<sup>T</sup>=B<sup>T</sup>A<sup>T</sup></code>、<code class="inline">(A<sup>-1</sup>)<sup>T</sup>=(A<sup>T</sup>)<sup>-1</sup></code>。</p>
-
+`
+    },
+    {
+      id: "sec-inverse",
+      num: "2.2",
+      title: "逆矩阵",
+      kicker: "重点",
+      lead: "逆矩阵通过伴随矩阵法或初等变换法求解，可逆的充要条件为 |A|≠0。",
+      body: `
 <h3 class="sub">二、逆矩阵及其求法</h3>
 <p>对 n 阶方阵 A，若存在 B 使 <code class="inline">AB=BA=E</code>，则 A 可逆且 <code class="inline">B=A<sup>-1</sup></code>；可逆充要条件为 <code class="inline">|A|≠0</code>。</p>
 <table class="cmp">
@@ -45,7 +53,27 @@ window.ALL_DATA["ml02"] = Object.assign({
 <tr><td>秩</td><td>r(A<sup>*</sup>)=n,1,0 对应 r(A)=n,n-1,≤n-2</td></tr>
 </table>
 <div class="callout tip"><b>技巧</b>：遇 <code class="inline">A<sup>*</sup></code> 即用 <code class="inline">A<sup>*</sup>=|A|A<sup>-1</sup></code> 转化，可简化运算。</div>
-
+`
+    },
+    {
+      id: "sec-elementary",
+      num: "2.3",
+      title: "初等变换与初等矩阵",
+      kicker: "重点",
+      lead: "初等变换是矩阵求解的通用工具，"左行右列"是连接初等变换与初等矩阵乘法的关键法则。",
+      body: `
+<h3 class="sub">五、初等矩阵与初等变换</h3>
+<p>单位阵 E 经<b>一次</b>初等变换所得矩阵称为初等矩阵，共三类：交换 <code class="inline">E(i,j)</code>、倍乘 <code class="inline">E(i(k))</code>、倍加 <code class="inline">E(ij(k))</code>。</p>
+<div class="callout key"><b>核心结论</b>：对 A 作<b>行</b>(列)初等变换等价于左(右)乘相应初等矩阵，口诀“左行右列”。初等矩阵均可逆，其逆仍为同类初等矩阵。</div>
+`
+    },
+    {
+      id: "sec-rank",
+      num: "2.4",
+      title: "矩阵的秩",
+      kicker: "重点",
+      lead: "矩阵的秩是刻画矩阵非零子式最高阶数的核心指标，初等变换不改变秩。",
+      body: `
 <h3 class="sub">四、矩阵的秩</h3>
 <p>A 中非零子式的最高阶数称为秩 <code class="inline">r(A)</code>。<b>初等变换不改变秩</b>，常用行变换把 A 化为阶梯形，非零行的行数即为秩。</p>
 <ul class="fancy">
@@ -53,11 +81,15 @@ window.ALL_DATA["ml02"] = Object.assign({
 <li><code class="inline">r(A+B)≤r(A)+r(B)</code>，<code class="inline">r(AB)≤min(r(A),r(B))</code></li>
 <li><code class="inline">AB=0</code> 时 <code class="inline">r(A)+r(B)≤n</code>（n 为列数）</li>
 </ul>
-
-<h3 class="sub">五、初等矩阵与初等变换</h3>
-<p>单位阵 E 经<b>一次</b>初等变换所得矩阵称为初等矩阵，共三类：交换 <code class="inline">E(i,j)</code>、倍乘 <code class="inline">E(i(k))</code>、倍加 <code class="inline">E(ij(k))</code>。</p>
-<div class="callout key"><b>核心结论</b>：对 A 作<b>行</b>(列)初等变换等价于左(右)乘相应初等矩阵，口诀“左行右列”。初等矩阵均可逆，其逆仍为同类初等矩阵。</div>
-
+`
+    },
+    {
+      id: "sec-block",
+      num: "2.5",
+      title: "分块矩阵",
+      kicker: "提高",
+      lead: "分块矩阵把大矩阵拆成子块运算，分块对角阵的逆与行列式可逐块处理。",
+      body: `
 <h3 class="sub">六、分块矩阵</h3>
 <p>用横竖线把矩阵分为若干子块、以子块为元素即分块矩阵，规则：</p>
 <ol class="fancy">
@@ -82,7 +114,7 @@ window.ALL_DATA["ml02"] = Object.assign({
 }, { quiz: { questions: [
   {
     type: "choice",
-    sec: "sec-main",
+    sec: "sec-inverse",
     q: "设矩阵 A = [[1,2],[3,4]]，利用伴随矩阵法 A⁻¹ = A*/|A| 求 A⁻¹，正确结果为：",
     options: [
       "[[2,-1],[-3/2,1/2]]",
@@ -95,7 +127,7 @@ window.ALL_DATA["ml02"] = Object.assign({
   },
   {
     type: "choice",
-    sec: "sec-main",
+    sec: "sec-inverse",
     q: "用初等行变换求可逆矩阵 A 的逆矩阵时，应构造分块矩阵并对其施行初等行变换，使其化为：",
     options: [
       "[A | I] → [I | A⁻¹]",
@@ -108,7 +140,7 @@ window.ALL_DATA["ml02"] = Object.assign({
   },
   {
     type: "choice",
-    sec: "sec-main",
+    sec: "sec-inverse",
     q: "设 A 为 3 阶矩阵且 |A| = 2，则其伴随矩阵的行列式 |A*| = ？",
     options: ["2", "4", "8", "1/2"],
     answer: 1,
@@ -116,7 +148,7 @@ window.ALL_DATA["ml02"] = Object.assign({
   },
   {
     type: "tf",
-    sec: "sec-main",
+    sec: "sec-inverse",
     q: "对任意 n 阶方阵 A（不要求 A 可逆），均有 A·A* = A*·A = |A|·I 成立。",
     options: ["正确", "错误"],
     answer: 0,
@@ -124,7 +156,7 @@ window.ALL_DATA["ml02"] = Object.assign({
   },
   {
     type: "choice",
-    sec: "sec-main",
+    sec: "sec-rank",
     q: "用初等行变换求矩阵 A = [[1,2,3],[2,4,6],[1,1,1]] 的秩，结果为：",
     options: ["1", "2", "3", "0"],
     answer: 1,
@@ -132,7 +164,7 @@ window.ALL_DATA["ml02"] = Object.assign({
   },
   {
     type: "choice",
-    sec: "sec-main",
+    sec: "sec-elementary",
     q: "设 E 是由单位阵交换第 i、j 两行所得的初等矩阵，A 为 n 阶矩阵，则乘积 E·A 表示对 A 施行了：",
     options: [
       "交换第 i、j 两列",
@@ -145,7 +177,7 @@ window.ALL_DATA["ml02"] = Object.assign({
   },
   {
     type: "tf",
-    sec: "sec-main",
+    sec: "sec-elementary",
     q: "对矩阵 A 施行一次初等行变换等价于对 A 左乘一个初等矩阵，施行一次初等列变换也等价于对 A 左乘一个初等矩阵。",
     options: ["正确", "错误"],
     answer: 1,
@@ -153,7 +185,7 @@ window.ALL_DATA["ml02"] = Object.assign({
   },
   {
     type: "choice",
-    sec: "sec-main",
+    sec: "sec-block",
     q: "设分块矩阵 M = [[A, O],[C, B]]，其中 A、B 均为方阵，O 为零矩阵，则行列式 |M| = ？",
     options: ["|A|·|B|", "|A|·|B| + |C|", "|A| + |B|", "|A|·|B| - |C|"],
     answer: 0,
